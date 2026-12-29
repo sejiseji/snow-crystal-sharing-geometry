@@ -1,0 +1,9 @@
+   Compiling scsg v1.0.0 (<research-workspace>)
+    Finished `release` profile [optimized] target(s) in 1.69s
+     Running `target/release/shape_sweep`
+fern-a v=55 p2=0 p3+=0 steps=420 n=1039 r=27 z=0 fill=0.458 boundary=false
+fern-b v=55 p2=1 p3+=0 steps=420 n=1177 r=28 z=0 fill=0.483 boundary=false
+fern-c v=55 p2=3 p3+=0 steps=420 n=1189 r=27 z=0 fill=0.524 boundary=false
+fern-d v=45 p2=1 p3+=0 steps=600 n=1357 r=30 z=0 fill=0.486 boundary=false
+fern-e v=70 p2=1 p3+=0 steps=320 n=1273 r=28 z=0 fill=0.522 boundary=false
+fern-f v=55 p2=1 p3+=1 steps=420 n=1579 r=27 z=0 fill=0.696 boundary=false

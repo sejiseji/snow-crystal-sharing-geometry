@@ -1,0 +1,4 @@
+'SCSG1.outsideFrontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SCSG1.patchExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SCSG1.ledgerExact' depends on axioms: [propext, Quot.sound]
+'SCSG1.implicitNonlocal' does not depend on any axioms

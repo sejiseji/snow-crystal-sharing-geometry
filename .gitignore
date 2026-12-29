@@ -1,0 +1,17 @@
+/target/
+/game/.godot/
+/game/models/*.import
+**/__pycache__/
+*.pyc
+.DS_Store
+/results/*.csv
+!/results/oracle-0060.csv
+/results/*.faces
+!/results/oracle-0060.faces
+/results/rejected-*.obj
+/results/repro-*.log
+/results/captures/*.png
+!/results/captures/group10-top.png
+!/results/captures/group10-stage2.png
+!/results/captures/group2-stage0.png
+!/results/captures/instances.png

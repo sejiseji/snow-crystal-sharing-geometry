@@ -1,0 +1,2 @@
+'SDMS.unaffectedFace' depends on axioms: [propext]
+'SDMS.incrementalExact' depends on axioms: [propext, Quot.sound]

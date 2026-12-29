@@ -1,0 +1,52 @@
+   Compiling scsg v1.0.0 (<research-workspace>)
+    Finished `release` profile [optimized] target(s) in 1.94s
+     Running `target/release/scsg`
+SURFACE thin t=60 total=428 added=414 removed=18 touched=414 full=39281
+SURFACE thin t=120 total=1232 added=1002 removed=198 touched=1044 full=39281
+SURFACE thin t=180 total=2204 added=1446 removed=474 touched=1848 full=39281
+SURFACE thin t=240 total=3932 added=2190 removed=462 touched=2382 full=39281
+SURFACE thin t=300 total=5600 added=2658 removed=990 touched=3480 full=39281
+SURFACE thin t=360 total=7568 added=2838 removed=870 touched=3510 full=39281
+PASS thin cells=39281 reps=6556 steps=360 solid=3343 r=34 z=0 contact=true supplied=60680180 released=0 direct_evals=14141160 delta_evals=2360160 auto_evals=2360160 max_overrides=0 max_frontier=0 switched=None
+SURFACE needle t=160 total=1088 added=1068 removed=12 touched=854 full=33299
+PASS needle cells=33299 reps=5609 steps=160 solid=271 r=1 z=22 contact=false supplied=637560 released=0 direct_evals=5327840 delta_evals=897440 auto_evals=897440 max_overrides=0 max_frontier=0 switched=None
+SURFACE low t=100 total=344 added=330 removed=18 touched=372 full=40023
+SURFACE low t=200 total=896 added=678 removed=126 touched=828 full=40023
+SURFACE low t=300 total=1904 added=1412 removed=404 touched=1781 full=40023
+SURFACE low t=400 total=3356 added=2466 removed=1014 touched=3138 full=40023
+SURFACE low t=500 total=5336 added=3824 removed=1844 touched=5160 full=40023
+PASS low cells=40023 reps=6678 steps=500 solid=3011 r=27 z=2 contact=false supplied=109962118 released=0 direct_evals=20011500 delta_evals=3339000 auto_evals=3339000 max_overrides=0 max_frontier=0 switched=None
+SURFACE high t=350 total=11552 added=11552 removed=32 touched=16235 full=40023
+PASS high cells=40023 reps=6678 steps=350 solid=7515 r=38 z=1 contact=true supplied=196957822 released=0 direct_evals=14008050 delta_evals=2337300 auto_evals=2337300 max_overrides=0 max_frontier=0 switched=None
+SURFACE history t=180 total=15948 added=15934 removed=18 touched=14288 full=67937
+PASS history cells=67937 reps=11357 steps=180 solid=5085 r=19 z=9 contact=false supplied=11516 released=0 direct_evals=12228660 delta_evals=2044260 auto_evals=2044260 max_overrides=0 max_frontier=0 switched=None
+SURFACE reverse t=180 total=18344 added=18344 removed=32 touched=15203 full=67937
+PASS reverse cells=67937 reps=11357 steps=180 solid=5667 r=20 z=10 contact=false supplied=13048896 released=0 direct_evals=12228660 delta_evals=2044260 auto_evals=2044260 max_overrides=0 max_frontier=0 switched=None
+SURFACE local t=180 total=1728 added=1714 removed=18 touched=2155 full=18227
+PASS local cells=18227 reps=3047 steps=180 solid=663 r=16 z=0 contact=false supplied=5654383 released=77976 direct_evals=3280860 delta_evals=1871324 auto_evals=2861755 max_overrides=11305 max_frontier=16644 switched=Some(29)
+SURFACE closed t=80 total=548 added=534 removed=18 touched=510 full=2979
+PASS closed cells=2979 reps=504 steps=80 solid=145 r=8 z=0 contact=false supplied=0 released=0 direct_evals=238320 delta_evals=40320 auto_evals=40320 max_overrides=0 max_frontier=0 switched=None
+SURFACE open t=80 total=548 added=534 removed=18 touched=510 full=2979
+PASS open cells=2979 reps=504 steps=80 solid=145 r=8 z=0 contact=false supplied=1471420 released=0 direct_evals=238320 delta_evals=40320 auto_evals=40320 max_overrides=0 max_frontier=0 switched=None
+SURFACE drain t=80 total=344 added=330 removed=18 touched=348 full=2979
+PASS drain cells=2979 reps=504 steps=80 solid=97 r=6 z=0 contact=false supplied=0 released=39290566 direct_evals=238320 delta_evals=40320 auto_evals=40320 max_overrides=0 max_frontier=0 switched=None
+timing local=false 0 direct_ms=51.192 shared_ms=8.841 adaptive_ms=8.929 setup_direct=0.033 setup_quotient_shared=2.483 setup_cached_adaptive=0.071 mode=shared
+timing local=false 1 direct_ms=51.766 shared_ms=8.850 adaptive_ms=8.802 setup_direct=0.034 setup_quotient_shared=2.717 setup_cached_adaptive=0.063 mode=shared
+timing local=false 2 direct_ms=51.065 shared_ms=8.982 adaptive_ms=8.906 setup_direct=0.034 setup_quotient_shared=2.835 setup_cached_adaptive=0.087 mode=shared
+timing local=false 3 direct_ms=51.817 shared_ms=9.067 adaptive_ms=8.648 setup_direct=0.034 setup_quotient_shared=2.716 setup_cached_adaptive=0.063 mode=shared
+timing local=false 4 direct_ms=51.448 shared_ms=8.825 adaptive_ms=8.624 setup_direct=0.034 setup_quotient_shared=2.758 setup_cached_adaptive=0.071 mode=shared
+timing local=false 5 direct_ms=52.080 shared_ms=9.156 adaptive_ms=8.898 setup_direct=0.034 setup_quotient_shared=2.830 setup_cached_adaptive=0.063 mode=shared
+timing local=false 6 direct_ms=52.202 shared_ms=8.773 adaptive_ms=8.875 setup_direct=0.034 setup_quotient_shared=2.741 setup_cached_adaptive=0.063 mode=shared
+timing local=false 7 direct_ms=52.154 shared_ms=8.981 adaptive_ms=8.913 setup_direct=0.034 setup_quotient_shared=2.697 setup_cached_adaptive=0.066 mode=shared
+timing local=false 8 direct_ms=51.915 shared_ms=8.662 adaptive_ms=8.994 setup_direct=0.034 setup_quotient_shared=2.903 setup_cached_adaptive=0.063 mode=shared
+median_0=51.817 median_1=8.850 median_2=8.898 median_3=0.034 median_4=2.741 median_5=0.063 local=false
+timing local=true 0 direct_ms=86.315 shared_ms=222.134 adaptive_ms=73.535 setup_direct=0.034 setup_quotient_shared=2.627 setup_cached_adaptive=0.063 mode=direct
+timing local=true 1 direct_ms=87.163 shared_ms=222.817 adaptive_ms=74.575 setup_direct=0.035 setup_quotient_shared=2.678 setup_cached_adaptive=0.084 mode=direct
+timing local=true 2 direct_ms=87.200 shared_ms=223.776 adaptive_ms=74.291 setup_direct=0.035 setup_quotient_shared=2.741 setup_cached_adaptive=0.091 mode=direct
+timing local=true 3 direct_ms=89.653 shared_ms=222.712 adaptive_ms=73.990 setup_direct=0.035 setup_quotient_shared=2.706 setup_cached_adaptive=0.065 mode=direct
+timing local=true 4 direct_ms=88.078 shared_ms=220.164 adaptive_ms=74.170 setup_direct=0.035 setup_quotient_shared=2.904 setup_cached_adaptive=0.079 mode=direct
+timing local=true 5 direct_ms=87.577 shared_ms=224.340 adaptive_ms=73.779 setup_direct=0.038 setup_quotient_shared=2.705 setup_cached_adaptive=0.067 mode=direct
+timing local=true 6 direct_ms=87.291 shared_ms=223.930 adaptive_ms=74.563 setup_direct=0.035 setup_quotient_shared=2.642 setup_cached_adaptive=0.064 mode=direct
+timing local=true 7 direct_ms=87.460 shared_ms=222.871 adaptive_ms=74.738 setup_direct=0.035 setup_quotient_shared=2.653 setup_cached_adaptive=0.065 mode=direct
+timing local=true 8 direct_ms=87.429 shared_ms=222.648 adaptive_ms=74.618 setup_direct=0.035 setup_quotient_shared=3.139 setup_cached_adaptive=0.064 mode=direct
+median_0=87.429 median_1=222.817 median_2=74.291 median_3=0.035 median_4=2.705 median_5=0.065 local=true

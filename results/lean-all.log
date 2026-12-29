@@ -1,0 +1,24 @@
+'SCSG1.outsideFrontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SCSG1.patchExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SCSG1.ledgerExact' depends on axioms: [propext, Quot.sound]
+'SCSG1.implicitNonlocal' does not depend on any axioms
+'FCCS.attachMass' depends on axioms: [propext, Quot.sound]
+'FCCS.historyExact' does not depend on any axioms
+'FCCS.historyOrderCounterexample' does not depend on any axioms
+'LDCS.outsideFrontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LDCS.nextSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LDCS.patchExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LDCS.decodeEncode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LDCS.emptyWhenSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LDCS.patchThenCompress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SCSG.pairFluxMass' depends on axioms: [propext, Quot.sound]
+'SCSG.attachmentMass' depends on axioms: [propext, Quot.sound]
+'SCSG.freezingMass' depends on axioms: [propext, Quot.sound]
+'SCSG.invariantStep' depends on axioms: [Quot.sound]
+'SCSG.exactLift' depends on axioms: [Quot.sound]
+'SCSG.oneStep' depends on axioms: [Quot.sound]
+'SCSG.manySteps' depends on axioms: [Quot.sound]
+'SCSG.refinementExact' depends on axioms: [Quot.sound]
+'SCSG.unequalCannotShare' does not depend on any axioms
+'SDMS.unaffectedFace' depends on axioms: [propext]
+'SDMS.incrementalExact' depends on axioms: [propext, Quot.sound]
