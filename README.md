@@ -45,3 +45,6 @@ The first 240 simulation steps are identical and subsequent conditions vary. The
 [Definitions, implementation and validation](research-v1.3/README.md). Reuses isolated crystal trajectories and recomputes exact interaction regions in a shared stationary vapor environment. Equal visible shape can conceal different vapor states; dense interactions can reverse the performance benefit.
 
 ![Independent versus coupled crystal growth](research-v1.3/results/captures/close-1-top.png)
+
+## v1.4 Growth–Thaw Crystal Sharing
+[Definition, validation and native mesh gallery](research-v1.4/README.md). Adds finite ice-to-vapor transfer and bidirectional surface delta updates; not physical calibration or time reversal.

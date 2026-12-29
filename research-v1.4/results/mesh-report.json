@@ -1,0 +1,104 @@
+[
+  {
+    "name": "cycle-0480",
+    "solid": 1345,
+    "triangles": 20060,
+    "exposed_faces": 7340,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "cycle-0490",
+    "solid": 565,
+    "triangles": 9236,
+    "exposed_faces": 3488,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 139,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "cycle-0500",
+    "solid": 193,
+    "triangles": 3572,
+    "exposed_faces": 1400,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 133,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "cycle-0520",
+    "solid": 19,
+    "triangles": 308,
+    "exposed_faces": 116,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 7,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "cycle-0640",
+    "solid": 3199,
+    "triangles": 27188,
+    "exposed_faces": 7196,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "cycle-0760",
+    "solid": 4441,
+    "triangles": 36524,
+    "exposed_faces": 9380,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": true,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": false
+  }
+]

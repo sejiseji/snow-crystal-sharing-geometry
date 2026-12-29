@@ -131,3 +131,10 @@ Lean4 38定理（v0.1/v0.2/v0.3の基礎24、境界・差分10、表面4）。�
 [環境合成・非干渉と交差補正の定義・独立検証](research-v1.3/README.ja.md)。単独結晶の計算履歴を保持し、共通蒸気場で影響し合う候補だけを厳密に再計算します。形状が同じでも内部蒸気が異なる反例と、密な相互作用での性能逆転も公開しています。
 
 ![独立生成の合成と共通蒸気場の比較](research-v1.3/results/captures/close-1-top.png)
+
+## 拡張 v1.4：成長融解結晶共有（GTCS）
+[成長・融解の定義、収支、再現手順](research-v1.4/README.ja.md)。固体から蒸気への移行と双方向表面更新を追加。完全消失時に核が残らず再成長できない反例も収録。
+
+| 成長 | 融解 | 再成長 |
+| --- | --- | --- |
+| ![成長](research-v1.4/results/captures/0480-top.png) | ![融解](research-v1.4/results/captures/0500-top.png) | ![再成長](research-v1.4/results/captures/0640-top.png) |

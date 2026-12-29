@@ -1,0 +1,4 @@
+'RCGS.transfer_nonneg' depends on axioms: [propext, Quot.sound]
+'RCGS.eight_out' depends on axioms: [propext, Quot.sound]
+'RCGS.eight_in' depends on axioms: [propext, Quot.sound]
+'RCGS.thaw_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

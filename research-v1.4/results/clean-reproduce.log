@@ -1,0 +1,15 @@
+PASS lean-BoundaryDelta
+PASS lean-Composition
+PASS lean-Facets
+PASS lean-LocalDelta
+PASS lean-Reversible
+PASS lean-Sharing
+PASS lean-Surface
+PASS rust-debug
+PASS rust-release
+PASS cycle
+PASS oracle
+PASS mesh
+PASS godot-import
+PASS godot-render
+PASS five deterministic OBJ hashes

@@ -1,0 +1,11 @@
+   Compiling scsg v1.4.0 (.)
+    Finished `release` profile [optimized] target(s) in 1.79s
+     Running `target/release/cycle`
+PASS radius=5, oracle=true, cells=455 reps=80 direct_step_ms=1.374 shared_step_ms=0.234, supply=6380160 release=1515868
+snapshot cycle-0480 cells=1345 faces=7340 patch_added=0 patch_removed=0
+snapshot cycle-0490 cells=565 faces=3488 patch_added=72 patch_removed=600
+snapshot cycle-0500 cells=193 faces=1400 patch_added=0 patch_removed=192
+snapshot cycle-0520 cells=19 faces=116 patch_added=0 patch_removed=0
+snapshot cycle-0640 cells=3199 faces=7196 patch_added=96 patch_removed=96
+snapshot cycle-0760 cells=4441 faces=9380 patch_added=0 patch_removed=0
+PASS radius=38, oracle=false, cells=40023 reps=6678 direct_step_ms=303.270 shared_step_ms=50.062, supply=520876728 release=190320840
