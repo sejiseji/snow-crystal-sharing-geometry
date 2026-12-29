@@ -54,3 +54,6 @@ The first 240 simulation steps are identical and subsequent conditions vary. The
 
 ## v1.6 Bounded Leaf Crystal Sharing
 [Definition and LOD gallery](research-v1.6/README.md): bounded occupied-solid-set distance, component preservation, and exact reconstruction from retained data.
+
+## v1.7 Adaptive Crystal Sharing
+[Exact mode switching and performance boundaries](research-v1.7/README.md).

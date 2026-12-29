@@ -1,0 +1,3 @@
+# Adaptive Crystal Sharing (ACS) — SCSG v1.7
+[Japanese specification, benchmarks and native renders](README.ja.md).
+Exact bidirectional switching between direct, rotational quotient and sparse residual execution under a common time-dependent phase contract. Deterministic proxy r+4f, periodic conversion check, dense-state necessary-condition rejection; not a wall-time or optimality guarantee. External state edits and their mass changes are separate from model flux. 4 new Lean theorems, 3 Rust tests; 69,440 independent Python states and 10,405,980 direct Rust state comparisons. All three paths exercised; four validated Godot meshes.

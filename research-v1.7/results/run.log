@@ -1,0 +1,9 @@
+   Compiling scsg v1.7.0 (.)
+    Finished `release` profile [optimized] target(s) in 1.77s
+     Running `target/release/select`
+PASS small=true cells=1085 steps=64 modes direct/orbit/delta=[24, 32, 8] direct_evals=69440 adaptive_evals=33641 checked_direct_step_ms=1.958 adaptive_step_ms=1.473
+snapshot adaptive-0080 mode=Orbit cells=49
+snapshot adaptive-0120 mode=Delta cells=79
+snapshot adaptive-0183 mode=Direct cells=475
+snapshot adaptive-0260 mode=Orbit cells=49
+PASS small=false cells=40023 steps=260 modes direct/orbit/delta=[64, 156, 40] direct_evals=10405980 adaptive_evals=3872039 checked_direct_step_ms=112.862 adaptive_step_ms=49.473
