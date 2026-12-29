@@ -25,8 +25,8 @@ See [Japanese research definition and evidence](README.ja.md). The Rust library 
 The 1D diffusion check includes a negative result: increasing resolution at the prototype's fixed integer scale increases error. It is not evidence of calibrated physical morphology. Released under the [MIT License](LICENSE). Previous versions and existing games are unchanged.
 
 
-## Research preview: v1.1 (not part of the v1.0 release)
+## Extension v1.1: Growth History Branch Sharing (GHBS)
 
 ![Twelve crystal variants grown from the same first 240 simulation steps](docs/images/v1.1-preview.png)
 
-A visual preview of growth-history branching. The first 240 simulation steps are identical and subsequent conditions vary. The image is from ongoing research; the v1.1 implementation is not included in the fixed v1.0 release.
+The first 240 simulation steps are identical and subsequent conditions vary. The verified [v1.1 implementation, definitions, tests and meshes](research-v1.1/README.md) are now available under MIT. The fixed v1.0 tag is unchanged.

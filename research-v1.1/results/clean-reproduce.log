@@ -1,0 +1,16 @@
+PASS lean-BoundaryDelta
+PASS lean-Branch
+PASS lean-Facets
+PASS lean-LocalDelta
+PASS lean-Sharing
+PASS lean-Surface
+PASS rust-debug
+PASS rust-release
+PASS branch
+PASS oracle-rust
+PASS oracle
+PASS mesh
+PASS godot-import
+PASS godot-capture
+PASS godot-interaction
+PASS 14 deterministic OBJ hashes and all independent checks

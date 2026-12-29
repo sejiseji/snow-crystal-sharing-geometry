@@ -1,0 +1,15 @@
+PASS topology fixtures: tetrahedron accepted; point-weld (edges=0 violations, vertex=1), doubled face, reversed face and degenerate triangle rejected
+PASS prefix-0120: cells=85 exposed_faces=452 triangles=1244 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS prefix-0240: cells=265 exposed_faces=1412 triangles=3884 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-01: cells=793 exposed_faces=4412 triangles=11996 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-02: cells=877 exposed_faces=4796 triangles=13100 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-03: cells=925 exposed_faces=5036 triangles=13772 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-04: cells=967 exposed_faces=5216 triangles=14300 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-05: cells=1405 exposed_faces=3584 triangles=12788 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-06: cells=1429 exposed_faces=3428 triangles=12572 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-07: cells=1599 exposed_faces=7088 triangles=17492 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-08: cells=1969 exposed_faces=8528 triangles=20324 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-09: cells=1849 exposed_faces=8816 triangles=20324 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-10: cells=1633 exposed_faces=5840 triangles=16196 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-11: cells=949 exposed_faces=5300 triangles=14396 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0
+PASS variant-12: cells=1483 exposed_faces=3512 triangles=12956 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False connected=True volume_ok=True zero_area=0

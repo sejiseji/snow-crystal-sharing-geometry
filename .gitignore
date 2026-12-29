@@ -15,3 +15,12 @@
 !/results/captures/group10-stage2.png
 !/results/captures/group2-stage0.png
 !/results/captures/instances.png
+
+# Reproduction outputs for extensions
+/research-v*/target/
+/research-v*/game/.godot/
+/research-v*/game/models/*.import
+/research-v*/results/*.csv
+/research-v*/results/*.faces
+/research-v*/results/repro-*.log
+/research-v*/results/rejected-*.obj

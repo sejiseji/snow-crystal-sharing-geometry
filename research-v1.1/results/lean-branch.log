@@ -1,0 +1,6 @@
+'GHBS.futureSameState' depends on axioms: [propext]
+'GHBS.futureSupplyDifference' depends on axioms: [propext, Quot.sound]
+'GHBS.futureReleaseDifference' depends on axioms: [propext, Quot.sound]
+'GHBS.groupedTransition' depends on axioms: [Quot.sound]
+'GHBS.unequalCannotMerge' does not depend on any axioms
+'GHBS.equalObservationNotFuture' does not depend on any axioms

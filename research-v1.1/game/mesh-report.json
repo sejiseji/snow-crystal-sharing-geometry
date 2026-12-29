@@ -1,0 +1,240 @@
+[
+  {
+    "name": "prefix-0120",
+    "solid": 85,
+    "triangles": 1244,
+    "exposed_faces": 452,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "prefix-0240",
+    "solid": 265,
+    "triangles": 3884,
+    "exposed_faces": 1412,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-01",
+    "solid": 793,
+    "triangles": 11996,
+    "exposed_faces": 4412,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-02",
+    "solid": 877,
+    "triangles": 13100,
+    "exposed_faces": 4796,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-03",
+    "solid": 925,
+    "triangles": 13772,
+    "exposed_faces": 5036,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-04",
+    "solid": 967,
+    "triangles": 14300,
+    "exposed_faces": 5216,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-05",
+    "solid": 1405,
+    "triangles": 12788,
+    "exposed_faces": 3584,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-06",
+    "solid": 1429,
+    "triangles": 12572,
+    "exposed_faces": 3428,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-07",
+    "solid": 1599,
+    "triangles": 17492,
+    "exposed_faces": 7088,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-08",
+    "solid": 1969,
+    "triangles": 20324,
+    "exposed_faces": 8528,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-09",
+    "solid": 1849,
+    "triangles": 20324,
+    "exposed_faces": 8816,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-10",
+    "solid": 1633,
+    "triangles": 16196,
+    "exposed_faces": 5840,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-11",
+    "solid": 949,
+    "triangles": 14396,
+    "exposed_faces": 5300,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "variant-12",
+    "solid": 1483,
+    "triangles": 12956,
+    "exposed_faces": 3512,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "connected": true,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  }
+]

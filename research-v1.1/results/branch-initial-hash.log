@@ -1,0 +1,44 @@
+   Compiling scsg v1.1.0 (<research-workspace>)
+    Finished `release` profile [optimized] target(s) in 2.17s
+     Running `target/release/scsg`
+FULL CHECK same: paths=128 steps=100 direct_calls=12800 branch_calls=100 full_cell_evals=65728000 branch_cell_evals=86000 peak_unique_state_cells=860 independent_quotient_cells=110080 rejoined_transitions=0
+RUN same 0: direct=589.768 per_quotient=103.794 branch=1.899 init_direct=0.600 init_per=1.442 init_branch=0.009
+RUN same 1: direct=594.295 per_quotient=103.803 branch=1.877 init_direct=0.562 init_per=1.198 init_branch=0.008
+RUN same 2: direct=599.079 per_quotient=104.434 branch=1.919 init_direct=0.479 init_per=1.105 init_branch=0.008
+RUN same 3: direct=594.187 per_quotient=103.688 branch=1.886 init_direct=1.400 init_per=1.093 init_branch=0.013
+RUN same 4: direct=594.284 per_quotient=103.507 branch=1.940 init_direct=0.650 init_per=1.366 init_branch=0.009
+RUN same 5: direct=594.330 per_quotient=104.939 branch=1.937 init_direct=0.483 init_per=1.116 init_branch=0.010
+RUN same 6: direct=597.751 per_quotient=104.138 branch=1.930 init_direct=0.486 init_per=1.106 init_branch=0.018
+MEDIAN same: direct_ms=594.295 per_quotient_ms=103.803 branch_ms=1.919 init_direct_ms=0.562 init_per_ms=1.116 init_branch_ms=0.009
+FULL CHECK prefix: paths=96 steps=120 direct_calls=11520 branch_calls=3180 full_cell_evals=59155200 branch_cell_evals=2734800 peak_unique_state_cells=82560 independent_quotient_cells=82560 rejoined_transitions=0
+RUN prefix 0: direct=534.949 per_quotient=93.770 branch=87.690 init_direct=0.378 init_per=0.869 init_branch=0.008
+RUN prefix 1: direct=534.241 per_quotient=93.189 branch=87.477 init_direct=0.358 init_per=0.801 init_branch=0.008
+RUN prefix 2: direct=537.575 per_quotient=93.532 branch=87.422 init_direct=0.445 init_per=0.811 init_branch=0.008
+RUN prefix 3: direct=535.999 per_quotient=93.254 branch=87.306 init_direct=0.352 init_per=0.813 init_branch=0.008
+RUN prefix 4: direct=537.773 per_quotient=93.072 branch=87.456 init_direct=0.351 init_per=0.810 init_branch=0.008
+RUN prefix 5: direct=539.891 per_quotient=93.075 branch=87.314 init_direct=0.359 init_per=0.820 init_branch=0.008
+RUN prefix 6: direct=533.897 per_quotient=93.552 branch=87.316 init_direct=0.358 init_per=0.817 init_branch=0.010
+MEDIAN prefix: direct_ms=535.999 per_quotient_ms=93.254 branch_ms=87.422 init_direct_ms=0.358 init_per_ms=0.813 init_branch_ms=0.008
+FULL CHECK distinct: paths=24 steps=100 direct_calls=2400 branch_calls=2400 full_cell_evals=12324000 branch_cell_evals=2064000 peak_unique_state_cells=20640 independent_quotient_cells=20640 rejoined_transitions=0
+RUN distinct 0: direct=114.361 per_quotient=19.798 branch=64.147 init_direct=0.089 init_per=0.204 init_branch=0.007
+RUN distinct 1: direct=114.845 per_quotient=19.620 branch=63.935 init_direct=0.095 init_per=0.200 init_branch=0.007
+RUN distinct 2: direct=113.188 per_quotient=19.369 branch=64.215 init_direct=0.089 init_per=0.201 init_branch=0.010
+RUN distinct 3: direct=113.349 per_quotient=19.211 branch=64.518 init_direct=0.091 init_per=0.211 init_branch=0.008
+RUN distinct 4: direct=112.407 per_quotient=19.185 branch=64.372 init_direct=0.088 init_per=0.214 init_branch=0.008
+RUN distinct 5: direct=112.105 per_quotient=19.799 branch=64.317 init_direct=0.095 init_per=0.200 init_branch=0.008
+RUN distinct 6: direct=112.300 per_quotient=19.407 branch=64.571 init_direct=0.101 init_per=0.203 init_branch=0.008
+MEDIAN distinct: direct_ms=113.188 per_quotient_ms=19.407 branch_ms=64.317 init_direct_ms=0.091 init_per_ms=0.203 init_branch_ms=0.008
+GALLERY forked 12 paths at t=240: 1 physical state
+GALLERY variant-01 profile=(0, 0, 0, 38) cells=793 r=24 z=0 gross=Flow { supplied: 4232238, released: 66659728 }
+GALLERY variant-02 profile=(1, 0, 0, 45) cells=877 r=24 z=0 gross=Flow { supplied: 16901232, released: 0 }
+GALLERY variant-03 profile=(2, 0, 0, 55) cells=925 r=24 z=0 gross=Flow { supplied: 130957690, released: 0 }
+GALLERY variant-04 profile=(3, 0, 0, 65) cells=967 r=25 z=0 gross=Flow { supplied: 245762052, released: 0 }
+GALLERY variant-05 profile=(5, 1, 0, 60) cells=1405 r=23 z=0 gross=Flow { supplied: 190023890, released: 0 }
+GALLERY variant-06 profile=(9, 2, 0, 70) cells=1429 r=23 z=0 gross=Flow { supplied: 304667404, released: 0 }
+GALLERY variant-07 profile=(1, 0, 1, 45) cells=1599 r=24 z=1 gross=Flow { supplied: 25675606, released: 0 }
+GALLERY variant-08 profile=(2, 0, 2, 55) cells=1969 r=23 z=2 gross=Flow { supplied: 148963932, released: 0 }
+GALLERY variant-09 profile=(1, 0, 5, 45) cells=1849 r=22 z=5 gross=Flow { supplied: 43280780, released: 0 }
+GALLERY variant-10 profile=(1, 1, 1, 52) cells=1633 r=24 z=1 gross=Flow { supplied: 108412192, released: 0 }
+GALLERY variant-11 profile=(0, 0, 0, 75) cells=949 r=26 z=0 gross=Flow { supplied: 359912820, released: 0 }
+GALLERY variant-12 profile=(12, 3, 0, 72) cells=1483 r=23 z=0 gross=Flow { supplied: 327452270, released: 0 }
+GALLERY final unique=12 transitions=3120 cell_evals=33299760

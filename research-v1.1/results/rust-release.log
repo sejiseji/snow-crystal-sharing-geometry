@@ -1,0 +1,52 @@
+   Compiling scsg v1.1.0 (<research-workspace>)
+    Finished `release` profile [optimized] target(s) in 3.96s
+     Running unittests src/lib.rs (target/release/build/scsg/dc743b5ac9709e7a/out/scsg-dc743b5ac9709e7a)
+
+running 32 tests
+test branch::tests::forced_hash_collision_is_not_merge ... ok
+test branch::tests::path_and_contract_errors ... ok
+test branch::tests::exact_rejoin_but_separate_gross_ledger ... ok
+test tests::boundary_supply_and_drain ... ok
+test surface_tests::six_shared_faces_removed ... ok
+test branch::tests::same_mesh_insufficient ... ok
+test tests::fixed_point_rounding_bound ... ok
+test branch::tests::normalize_only_valid_redundancy ... ok
+test branch::tests::invalid_budget_atomic ... ok
+test surface_tests::invalid_additions_atomic ... ok
+test tests::dense_switch ... ok
+test surface_tests::monotone_rejection ... ok
+test tests::foreign_quotient ... ok
+test tests::invalid_bounds ... ok
+test branch::tests::fork_after_history ... ok
+test tests::flux_antisymmetry ... ok
+test tests::freeze_mass ... ok
+test tests::asym_initial_direct ... ok
+test tests::invalid_environment_atomic ... ok
+test tests::ledger_when_equal_state ... ok
+test tests::no_contact_no_attachment ... ok
+test tests::invalid_state ... ok
+test tests::override_outside_dependency_no_effect ... ok
+test tests::profile_overflow_rejected ... ok
+test tests::orbit_count ... ok
+test tests::rotate_six ... ok
+test tests::solid_no_exchange ... ok
+test tests::bounded_local_random ... ok
+test surface_tests::randomized_surface_updates ... ok
+test branch::tests::prefix_and_diverge ... ok
+test branch::tests::local_override_reference_random ... ok
+test tests::random_env_full_sparse_and_auto ... ok
+
+test result: ok. 32 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running unittests src/main.rs (target/release/build/scsg/183fc1db79eb13b2/out/scsg-183fc1db79eb13b2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests scsg
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
