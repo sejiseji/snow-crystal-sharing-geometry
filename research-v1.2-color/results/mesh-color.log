@@ -1,0 +1,7 @@
+PASS fern-lattice: 9960 vertices and 20300 triangles unchanged; labels (5816, 7242, 7242); SHA256 geometry 9a58da958931540faa6024fc3d4b0669fe44079533e8bdee7aad83c5eed82ba3
+PASS fern-epoch: 9960 vertices and 20300 triangles unchanged; labels (1172, 6624, 12504); SHA256 geometry 9a58da958931540faa6024fc3d4b0669fe44079533e8bdee7aad83c5eed82ba3
+PASS fern-phase1: 9960 vertices and 20300 triangles unchanged; labels (7242, 5816, 7242); SHA256 geometry 9a58da958931540faa6024fc3d4b0669fe44079533e8bdee7aad83c5eed82ba3
+PASS branch-lattice: 10080 vertices and 20324 triangles unchanged; labels (6608, 6858, 6858); SHA256 geometry 796154749a72fe7c36007c5d4c4bd4284752455b0c24f6d665a1323d274af3c6
+PASS branch-epoch: 10080 vertices and 20324 triangles unchanged; labels (500, 1224, 18600); SHA256 geometry 796154749a72fe7c36007c5d4c4bd4284752455b0c24f6d665a1323d274af3c6
+PASS branch-phase1: 10080 vertices and 20324 triangles unchanged; labels (6858, 6608, 6858); SHA256 geometry 796154749a72fe7c36007c5d4c4bd4284752455b0c24f6d665a1323d274af3c6
+PASS 6 colored models, verified color assignment and geometry preserved

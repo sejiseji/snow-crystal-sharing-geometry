@@ -1,0 +1,5 @@
+   Compiling scsg-three-color v0.1.0 (<research-workspace>)
+    Finished `release` profile [optimized] target(s) in 0.36s
+     Running `target/release/scsg-three-color`
+PASS fern: cells=1357 directed_occupied_edges=3420 three_clique=true unique_geometry_orbits=227 lattice_counts=[391, 483, 483] epoch_counts=[85, 456, 816] exposed_faces=7436 lattice_face_counts=[2126, 2655, 2655] epoch_face_counts=[416, 2400, 4620]
+PASS branch: cells=1849 directed_occupied_edges=5976 three_clique=true unique_geometry_orbits=309 lattice_counts=[613, 618, 618] epoch_counts=[85, 180, 1584] exposed_faces=8816 lattice_face_counts=[2888, 2964, 2964] epoch_face_counts=[248, 588, 7980]

@@ -1,0 +1,10 @@
+PASS lean
+PASS rust-debug
+PASS rust-release
+PASS lattice-labels
+PASS colorize
+PASS geometry-cost
+PASS godot-import
+PASS godot-render
+PASS godot-interaction
+PASS all 10 OBJ/MTL hashes, proof, direct label oracle and geometry equality

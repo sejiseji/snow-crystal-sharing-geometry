@@ -30,3 +30,11 @@ The 1D diffusion check includes a negative result: increasing resolution at the 
 ![Twelve crystal variants grown from the same first 240 simulation steps](docs/images/v1.1-preview.png)
 
 The first 240 simulation steps are identical and subsequent conditions vary. The verified [v1.1 implementation, definitions, tests and meshes](research-v1.1/README.md) are now available under MIT. The fixed v1.0 tag is unchanged.
+
+## Extension v1.2: Triadic Crystal Color Sharing (TCCS)
+
+[Three-color lemma, layer-aware rotational decoding, implementation and validation](research-v1.2-color/README.md). Geometry remains invariant; a layer-dependent 60° color involution allows exact decoding, and a shared palette phase changes only three material assignments. The growth-epoch mode is a separate visual contract.
+
+| Proper adjacency coloring | Growth-epoch coloring |
+| --- | --- |
+| ![Three-color](research-v1.2-color/results/captures/fern-lattice.png) | ![Growth epochs](research-v1.2-color/results/captures/fern-epoch.png) |

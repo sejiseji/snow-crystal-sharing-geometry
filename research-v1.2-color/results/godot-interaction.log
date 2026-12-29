@@ -1,0 +1,9 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M4 Pro
+
+MODEL fern lattice surfaces=3 colors=[(0.32, 0.72, 0.88, 1.0), (0.97, 0.76, 0.41, 1.0), (0.66, 0.49, 0.88, 1.0)]
+MODEL fern phase1 surfaces=3 colors=[(0.32, 0.72, 0.88, 1.0), (0.97, 0.76, 0.41, 1.0), (0.66, 0.49, 0.88, 1.0)]
+MODEL fern lattice surfaces=3 colors=[(0.32, 0.72, 0.88, 1.0), (0.97, 0.76, 0.41, 1.0), (0.66, 0.49, 0.88, 1.0)]
+MODEL fern epoch surfaces=3 colors=[(0.96, 0.86, 0.66, 1.0), (0.68, 0.57, 0.87, 1.0), (0.3, 0.69, 0.88, 1.0)]
+MODEL branch epoch surfaces=3 colors=[(0.96, 0.86, 0.66, 1.0), (0.68, 0.57, 0.87, 1.0), (0.3, 0.69, 0.88, 1.0)]
+INTERACTION PASS real buttons, shared palette phase updates only 3 materials on identical mesh resource

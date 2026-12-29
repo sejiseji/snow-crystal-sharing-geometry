@@ -1,0 +1,2 @@
+PASS planar fern: cells/support=1357, normalized mean width W=89.196152423 lattice-distance units, declared shared phase factor G=W*log2(3)=141.372556799 distance-bit; rotation invariant
+Fixed phase is not a varying factor. Independent per-cell color choices define a different state space.

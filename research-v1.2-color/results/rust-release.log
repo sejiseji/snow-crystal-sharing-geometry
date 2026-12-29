@@ -1,0 +1,34 @@
+   Compiling scsg-three-color v1.2.0 (<research-workspace>)
+    Finished `release` profile [optimized] target(s) in 0.26s
+     Running unittests src/lib.rs (target/release/build/scsg-three-color/d0e42469f3b8375c/out/scsg_three_color-d0e42469f3b8375c)
+
+running 14 tests
+test tests::axis_all_six_witnesses_equal ... ok
+test tests::epoch_monotone_and_latent_origin ... ok
+test tests::epoch_not_proper_coloring ... ok
+test tests::fixed_palette_c6_impossible_on_adjacent_orbit ... ok
+test tests::full_i32_label_inputs_safe ... ok
+test tests::global_rotation_map_impossible ... ok
+test tests::horizontal_only_rule_fails_vertically ... ok
+test tests::invalid_geometry_bound ... ok
+test tests::palette_global_phase ... ok
+test tests::phase_rotation_conjugation ... ok
+test tests::two_colors_impossible_on_triangle ... ok
+test tests::rotation_equivariance_and_involution ... ok
+test tests::all_eight_neighbors_3_colors ... ok
+test tests::orbit_recipe_all_points_and_phases ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/scsg-three-color/6e0a66b399376b85/out/scsg_three_color-6e0a66b399376b85)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests scsg_three_color
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

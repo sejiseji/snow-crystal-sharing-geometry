@@ -1,0 +1,12 @@
+{
+  "branch-base.obj": "ce4923dbcbd9644848ca2a494a92c5fe73b10080d14cf96cdceb3629cf9b5bef",
+  "branch-epoch.obj": "722f995de53ccb057db4ef55495cc789092f35722918d0567ff231aee716b8a4",
+  "branch-lattice.obj": "660362d9d3e3c5cb8fcb333c4cbf9bf227564ed52c0a1e8d5d53ccca6e3cc0c8",
+  "branch-phase1.obj": "8718e815c1be9d575b268a85b4e159cd4655a8c00f80061eb60840c72b47d4de",
+  "epoch.mtl": "ed384f481c36215505e70f8fa7cf85714efda862bed280e7d6929ff76cfae525",
+  "fern-base.obj": "1b98e6fa09dce1509221f3c591e43fa0466887b2a9aabea18e533e5315cc45d9",
+  "fern-epoch.obj": "a5113ffd908dead4a8348ccb68d9c5775b436aea4fdfd1a83bf889a45b47c03d",
+  "fern-lattice.obj": "5ac87b345e8433e74c7a0c2e7962850e4b1b5b2dcd0ccc5eb9afc83c6d2823b4",
+  "fern-phase1.obj": "da1cc5bcef7328edd17af6566b3ae905b0e0f454579582c9a9f6e36db0157b08",
+  "lattice.mtl": "129b31ae3d9f0d297b29b3209e4690f42f09e6ab9789f6f81abcd234f60abf97"
+}

@@ -1,0 +1,11 @@
+'TCCS.neighbor1' depends on axioms: [propext, Quot.sound]
+'TCCS.neighbor8' depends on axioms: [propext, Quot.sound]
+'TCCS.rotationEquivariance' depends on axioms: [propext, Quot.sound]
+'TCCS.noFixedC6ProperColor' does not depend on any axioms
+'TCCS.triangleNeedsThree' depends on axioms: [propext, Quot.sound]
+'TCCS.phaseInjective' depends on axioms: [propext, Quot.sound]
+'TCCS.noGlobalPermutationProper' depends on axioms: [propext, Quot.sound]
+'TCCS.orbitDecode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCCS.multipleWitnessesAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCCS.decodeThenPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCCS.rotationWithSharedPhase' depends on axioms: [propext, Quot.sound]
