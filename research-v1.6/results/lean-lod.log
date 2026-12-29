@@ -1,0 +1,2 @@
+'BLCS.cover_comp' does not depend on any axioms
+'BLCS.unit_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

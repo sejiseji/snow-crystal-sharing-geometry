@@ -1,0 +1,62 @@
+   Compiling scsg v1.6.0 (.)
+    Finished `release` profile [optimized] target(s) in 4.30s
+     Running unittests src/lib.rs (target/release/build/scsg/c960212c8c29281b/out/scsg-c960212c8c29281b)
+
+running 42 tests
+test composition::tests::packed_records_exact_and_size ... ok
+test reversible::tests::phase_legacy_matches ... ok
+test dynamic_bank::tests::refusal_atomic ... ok
+test lod::tests::path_keeps_middle_and_bound ... ok
+test reversible::tests::isolated_solid_unchanged ... ok
+test lod::tests::symmetry_preserved ... ok
+test lod::tests::isolated_and_pair_survive ... ok
+test lod::tests::refuse_empty_and_excess ... ok
+test reversible::tests::saturated_target ... ok
+test reversible::tests::rejected_phase_atomic ... ok
+test surface_tests::monotone_rejection ... ok
+test surface_tests::invalid_additions_atomic ... ok
+test reversible::tests::surface_birth_death ... ok
+test surface_tests::six_shared_faces_removed ... ok
+test tests::boundary_supply_and_drain ... ok
+test tests::fixed_point_rounding_bound ... ok
+test tests::flux_antisymmetry ... ok
+test composition::tests::overlap_and_clip_rejected ... ok
+test tests::asym_initial_direct ... ok
+test composition::tests::incompatible_contracts ... ok
+test tests::freeze_mass ... ok
+test tests::dense_switch ... ok
+test tests::invalid_bounds ... ok
+test tests::ledger_when_equal_state ... ok
+test tests::invalid_environment_atomic ... ok
+test tests::foreign_quotient ... ok
+test tests::invalid_state ... ok
+test tests::no_contact_no_attachment ... ok
+test tests::profile_overflow_rejected ... ok
+test tests::solid_no_exchange ... ok
+test reversible::tests::closed_mass_and_bounded ... ok
+test tests::orbit_count ... ok
+test tests::override_outside_dependency_no_effect ... ok
+test tests::rotate_six ... ok
+test tests::bounded_local_random ... ok
+test surface_tests::randomized_surface_updates ... ok
+test composition::tests::left_right_priority_not_physics ... ok
+test dynamic_bank::tests::dynamic_all_subsets ... ok
+test reversible::tests::random_surface_changes ... ok
+test composition::tests::separated_and_contact ... ok
+test composition::tests::varied_environment_and_seed_offsets ... ok
+test tests::random_env_full_sparse_and_auto ... ok
+
+test result: ok. 42 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running unittests src/bin/lod.rs (target/release/build/scsg/a92f4df285418c46/out/lod-a92f4df285418c46)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests scsg
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

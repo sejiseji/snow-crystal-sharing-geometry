@@ -1,0 +1,11 @@
+PASS topology fixtures: tetrahedron accepted; point-weld (edges=0 violations, vertex=1), doubled face, reversed face and degenerate triangle rejected
+PASS fern-0000: cells=1345 exposed_faces=7340 triangles=20060 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS fern-0001: cells=1237 exposed_faces=6692 triangles=18332 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS fern-0002: cells=1177 exposed_faces=6332 triangles=17372 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS fern-0004: cells=1117 exposed_faces=5972 triangles=16412 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS fern-0008: cells=1045 exposed_faces=5540 triangles=15260 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS multi-0000: cells=1828 exposed_faces=5424 triangles=18160 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0
+PASS multi-0001: cells=1776 exposed_faces=5112 triangles=17328 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0
+PASS multi-0002: cells=1776 exposed_faces=5112 triangles=17328 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0
+PASS multi-0004: cells=1776 exposed_faces=5112 triangles=17328 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0
+PASS multi-0008: cells=1776 exposed_faces=5112 triangles=17328 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0

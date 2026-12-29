@@ -1,0 +1,3 @@
+# Bounded Leaf Crystal Sharing (BLCS) — SCSG v1.6
+[Japanese definition, limitations, and gallery](README.ja.md).
+Simultaneous removal of graph leaves whose parent survives the round. Retains isolated points and two-cell components. Exact restoration from retained original and removal history. The maximum graph distance to a retained cell is at most the number of rounds; implies a bound on the closed occupied solid sets under the stated prism scale, not an exposed-surface or perceptual bound. 10 mesh topology checks, 5 new Lean theorems, 4 Rust tests and independent graph checks. Fern triangles 20,060 to 15,260; dense forms offer little benefit.

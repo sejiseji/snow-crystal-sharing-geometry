@@ -1,0 +1,10 @@
+PASS fern k=0 original=1345 retained=1345 max_graph_distance=0 components=1
+PASS fern k=1 original=1345 retained=1237 max_graph_distance=1 components=1
+PASS fern k=2 original=1345 retained=1177 max_graph_distance=2 components=1
+PASS fern k=4 original=1345 retained=1117 max_graph_distance=4 components=1
+PASS fern k=8 original=1345 retained=1045 max_graph_distance=8 components=1
+PASS multi k=0 original=1828 retained=1828 max_graph_distance=0 components=2
+PASS multi k=1 original=1828 retained=1776 max_graph_distance=1 components=2
+PASS multi k=2 original=1828 retained=1776 max_graph_distance=1 components=2
+PASS multi k=4 original=1828 retained=1776 max_graph_distance=1 components=2
+PASS multi k=8 original=1828 retained=1776 max_graph_distance=1 components=2

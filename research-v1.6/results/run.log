@@ -1,0 +1,15 @@
+   Compiling scsg v1.6.0 (.)
+    Finished `release` profile [optimized] target(s) in 1.60s
+     Running `target/release/lod`
+fern-0000 solid=1345 faces=7340 certificate=Certificate { rounds: 0, removed: 0, max_graph_distance: 0 } construction_ms=0.157
+fern-0001 solid=1237 faces=6692 certificate=Certificate { rounds: 1, removed: 108, max_graph_distance: 1 } construction_ms=0.225
+fern-0002 solid=1177 faces=6332 certificate=Certificate { rounds: 2, removed: 168, max_graph_distance: 2 } construction_ms=0.367
+fern-0004 solid=1117 faces=5972 certificate=Certificate { rounds: 4, removed: 228, max_graph_distance: 4 } construction_ms=0.694
+fern-0008 solid=1045 faces=5540 certificate=Certificate { rounds: 8, removed: 300, max_graph_distance: 8 } construction_ms=1.621
+PASS restore fern
+multi-0000 solid=1828 faces=5424 certificate=Certificate { rounds: 0, removed: 0, max_graph_distance: 0 } construction_ms=0.062
+multi-0001 solid=1776 faces=5112 certificate=Certificate { rounds: 1, removed: 52, max_graph_distance: 1 } construction_ms=0.232
+multi-0002 solid=1776 faces=5112 certificate=Certificate { rounds: 1, removed: 52, max_graph_distance: 1 } construction_ms=0.393
+multi-0004 solid=1776 faces=5112 certificate=Certificate { rounds: 1, removed: 52, max_graph_distance: 1 } construction_ms=0.407
+multi-0008 solid=1776 faces=5112 certificate=Certificate { rounds: 1, removed: 52, max_graph_distance: 1 } construction_ms=0.422
+PASS restore multi
