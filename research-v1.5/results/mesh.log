@@ -1,0 +1,5 @@
+PASS topology fixtures: tetrahedron accepted; point-weld (edges=0 violations, vertex=1), doubled face, reversed face and degenerate triangle rejected
+PASS multi-0100: cells=348 exposed_faces=1840 triangles=5072 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=4 volume_ok=True zero_area=0
+PASS multi-0150: cells=732 exposed_faces=3928 triangles=10784 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0
+PASS multi-0160: cells=356 exposed_faces=2288 triangles=6000 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=132 volume_ok=True zero_area=0
+PASS multi-0220: cells=1828 exposed_faces=5424 triangles=18160 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0

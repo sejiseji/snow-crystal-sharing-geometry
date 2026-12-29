@@ -138,3 +138,8 @@ Lean4 38定理（v0.1/v0.2/v0.3の基礎24、境界・差分10、表面4）。�
 | 成長 | 融解 | 再成長 |
 | --- | --- | --- |
 | ![成長](research-v1.4/results/captures/0480-top.png) | ![融解](research-v1.4/results/captures/0500-top.png) | ![再成長](research-v1.4/results/captures/0640-top.png) |
+
+## 拡張 v1.5：動的多結晶合成共有（DMCS）
+[多結晶・非静止基準・時変環境の定義と検証](research-v1.5/README.ja.md)。共通の時間依存契約で最大8核・64組合せの状態を厳密合成。ビットマスクで候補判定を軽量化し、小規模の性能逆転も記録。
+
+![多結晶再成長](research-v1.5/results/captures/0220-top.png)

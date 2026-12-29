@@ -1,0 +1,9 @@
+   Compiling scsg v1.5.0 (.)
+    Finished `release` profile [optimized] target(s) in 1.69s
+     Running `target/release/multi`
+PASS small=true cells=1355 scenarios=7 steps=60 all_states=569100 full_evals=569100 base_evals=325200 correction_evals=243384 setup_ms=0.115 direct_step_ms=10.548 bank_step_ms=17.332
+multi-0100: solid=348, correction=53304
+multi-0150: solid=732, correction=123845
+multi-0160: solid=356, correction=142973
+multi-0220: solid=1828, correction=232509
+PASS small=false cells=40023 scenarios=15 steps=220 all_states=132075900 full_evals=132075900 base_evals=44025300 correction_evals=18731109 setup_ms=2.072 direct_step_ms=1316.444 bank_step_ms=1248.712

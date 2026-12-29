@@ -48,3 +48,6 @@ The first 240 simulation steps are identical and subsequent conditions vary. The
 
 ## v1.4 Growth–Thaw Crystal Sharing
 [Definition, validation and native mesh gallery](research-v1.4/README.md). Adds finite ice-to-vapor transfer and bidirectional surface delta updates; not physical calibration or time reversal.
+
+## v1.5 Dynamic Multi-Crystal Composition Sharing
+[Definition and results](research-v1.5/README.md): nonstationary common baseline, fixed subsets, exact correction and explicit negative timing examples.

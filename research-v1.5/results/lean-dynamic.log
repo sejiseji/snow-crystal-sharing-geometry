@@ -1,0 +1,4 @@
+'DMCS.merge_zero' depends on axioms: [propext]
+'DMCS.gross_component' depends on axioms: [propext, Quot.sound]
+'DMCS.choose_unique' depends on axioms: [propext]
+'DMCS.local_representative_exact' depends on axioms: [propext]

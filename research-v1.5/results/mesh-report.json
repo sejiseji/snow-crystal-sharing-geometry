@@ -1,0 +1,70 @@
+[
+  {
+    "name": "multi-0100",
+    "solid": 348,
+    "triangles": 5072,
+    "exposed_faces": 1840,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 4,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "multi-0150",
+    "solid": 732,
+    "triangles": 10784,
+    "exposed_faces": 3928,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 2,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "multi-0160",
+    "solid": 356,
+    "triangles": 6000,
+    "exposed_faces": 2288,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 132,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "multi-0220",
+    "solid": 1828,
+    "triangles": 18160,
+    "exposed_faces": 5424,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 2,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  }
+]
