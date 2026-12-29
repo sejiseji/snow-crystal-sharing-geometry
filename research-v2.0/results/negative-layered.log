@@ -1,0 +1,4 @@
+   Compiling scsg v2.0.0 (.)
+    Finished `release` profile [optimized] target(s) in 2.08s
+     Running `target/release/scsg_runtime layered results/layered.json`
+Error: "edge incidence"

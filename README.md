@@ -1,4 +1,7 @@
-# Snow Crystal Sharing Geometry (SCSG) v1.0
+# Snow Crystal Sharing Geometry (SCSG)
+
+**Latest v2.0:** [Godot integration release and startup](research-v2.0/README.md) · [Fixed tag](https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/v2.0). The root code and base specification retain v1.0. Extensions are in separate directories.
+
 
 [日本語](README.ja.md) · [MIT License](LICENSE)
 
@@ -57,3 +60,6 @@ The first 240 simulation steps are identical and subsequent conditions vary. The
 
 ## v1.7 Adaptive Crystal Sharing
 [Exact mode switching and performance boundaries](research-v1.7/README.md).
+
+## v2.0 Godot integration research release
+[Run the actual Rust–Godot demo and review validation](research-v2.0/README.md). Native validated mesh generation, discrete growth/thaw playback, bounded LOD, color phase and shared mesh instances.

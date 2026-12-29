@@ -1,0 +1,9 @@
+   Compiling scsg v2.0.0 (.)
+    Finished `release` profile [optimized] target(s) in 2.10s
+     Running `target/release/scsg_runtime layered results/layered.json`
+REJECT layered step 100: edge incidence
+REJECT layered step 150: edge incidence
+REJECT layered step 180: edge incidence
+REJECT layered step 190: edge incidence
+REJECT layered step 210: edge incidence
+Error: "too few valid layered snapshots"

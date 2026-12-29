@@ -1,0 +1,22 @@
+PASS lean-Adaptive
+PASS lean-BoundaryDelta
+PASS lean-Composition
+PASS lean-DynamicBank
+PASS lean-Facets
+PASS lean-GameMesh
+PASS lean-LocalDelta
+PASS lean-Lod
+PASS lean-Reversible
+PASS lean-Sharing
+PASS lean-Surface
+PASS rust-debug
+PASS rust-release
+PASS build
+PASS single
+PASS multi
+PASS layered
+PASS oracle
+PASS invalid runtime preset preserves existing payload
+PASS godot-import
+PASS godot-render
+PASS all 3 payload hashes, independent mesh checks and reproducible runtime

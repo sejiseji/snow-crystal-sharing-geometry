@@ -1,0 +1,4 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/scsg_runtime layered results/layered.json`
+REJECT layered step 190: edge incidence
+PASS layered 6 frames exact direct comparison

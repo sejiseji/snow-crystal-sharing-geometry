@@ -1,0 +1,3 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/scsg_runtime multi results/multi.json`
+PASS multi 7 frames exact direct comparison

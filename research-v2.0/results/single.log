@@ -1,0 +1,4 @@
+   Compiling scsg v2.0.0 (.)
+    Finished `release` profile [optimized] target(s) in 2.10s
+     Running `target/release/scsg_runtime single results/single.json`
+PASS single 10 frames exact direct comparison

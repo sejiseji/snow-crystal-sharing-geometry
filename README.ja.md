@@ -1,4 +1,7 @@
-# 雪結晶共有幾何 / Snow Crystal Sharing Geometry (SCSG) v1.0
+# 雪結晶共有幾何 / Snow Crystal Sharing Geometry (SCSG)
+
+**最新 v2.0:** [Godot実用統合研究版・起動手順](research-v2.0/README.ja.md) ｜ [固定版タグ](https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/v2.0)。下記の基礎定義・ルートのコードはv1.0のまま保持。各拡張は独立したサブディレクトリにあります。
+
 **有限モデル研究版 — ゲーム用三次元造形生成基盤**
 
 [English](README.md) · [MIT License](LICENSE)
@@ -153,3 +156,10 @@ Lean4 38定理（v0.1/v0.2/v0.3の基礎24、境界・差分10、表面4）。�
 
 ## 拡張 v1.7：適応型結晶共有（ACS）
 [三方式の厳密切替・性能境界](research-v1.7/README.ja.md)。対称軌道、疎差分、直接計算を往復し、密な状態の共有準備を事前拒否。選択費用はヒューリスティックであり最適性を保証しない。
+
+## v2.0：Godot実用統合研究版
+[起動・実装・検査・実画面](research-v2.0/README.ja.md)。ローカルRustで生成した成長・融解・多結晶・立体結晶をGodotのArrayMeshへ変換し、詳細度・三色位相・同じメッシュの16個配置を操作可能。有限モデル研究用の最小実装で、実ゲームへの組み込みや物理校正は別課題。
+
+| 枝状 | 立体 |
+|---|---|
+| ![枝状結晶](research-v2.0/results/captures/single-480.png) | ![立体結晶](research-v2.0/results/captures/layered-angle.png) |
