@@ -1,0 +1,8 @@
+PASS comparison {'case': 'far', 'time': 120, 'actual': 170, 'independent': 170, 'common': 170, 'lost': 0, 'gained': 0}
+PASS comparison {'case': 'far', 'time': 240, 'actual': 506, 'independent': 506, 'common': 506, 'lost': 0, 'gained': 0}
+PASS comparison {'case': 'medium', 'time': 180, 'actual': 310, 'independent': 314, 'common': 310, 'lost': 4, 'gained': 0}
+PASS comparison {'case': 'medium', 'time': 360, 'actual': 926, 'independent': 954, 'common': 902, 'lost': 52, 'gained': 24}
+PASS comparison {'case': 'close', 'time': 150, 'actual': 176, 'independent': 197, 'common': 160, 'lost': 37, 'gained': 16}
+PASS comparison {'case': 'close', 'time': 300, 'actual': 497, 'independent': 597, 'common': 461, 'lost': 136, 'gained': 36}
+PASS comparison {'case': 'closed', 'time': 120, 'actual': 226, 'independent': 238, 'common': 226, 'lost': 12, 'gained': 0}
+PASS comparison {'case': 'closed', 'time': 240, 'actual': 650, 'independent': 696, 'common': 642, 'lost': 54, 'gained': 8}

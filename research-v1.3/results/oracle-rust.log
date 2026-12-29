@@ -1,0 +1,3 @@
+   Compiling scsg v1.3.0 (<research-workspace>)
+    Finished `release` profile [optimized] target(s) in 1.52s
+     Running `target/release/ecs_oracle`

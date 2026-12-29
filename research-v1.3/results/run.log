@@ -1,0 +1,23 @@
+   Compiling scsg v1.3.0 (<research-workspace>)
+    Finished `release` profile [optimized] target(s) in 1.88s
+     Running `target/release/scsg`
+PASS far: cells=40023 steps=240 shared_field_solid=506 independent_union_solid=506 first_frontier_overlap=128 first_state_difference=145 first_shape_difference=0 direct_evals=9605520 recompute_evals=259919 max_corrected=4003 max_frontier=7463 cache_entries=3440138 cache_frontier_entries=3811450 cache_logical_bytes=63590656 cache_evals=3811450 gross=Flow { supplied: 10801492, released: 0 }
+PASS medium: cells=40023 steps=360 shared_field_solid=926 independent_union_solid=954 first_frontier_overlap=30 first_state_difference=39 first_shape_difference=137 direct_evals=14408280 recompute_evals=4715497 max_corrected=22994 max_frontier=32351 cache_entries=7876138 cache_frontier_entries=8590588 cache_logical_bytes=145611400 cache_evals=8590588 gross=Flow { supplied: 28765040, released: 0 }
+PASS close: cells=40023 steps=300 shared_field_solid=497 independent_union_solid=597 first_frontier_overlap=3 first_state_difference=3 first_shape_difference=33 direct_evals=12006900 recompute_evals=3392364 max_corrected=18318 max_frontier=22719 cache_entries=5422886 cache_frontier_entries=5984220 cache_logical_bytes=100151352 cache_evals=5984220 gross=Flow { supplied: 14098326, released: 0 }
+PASS closed: cells=40023 steps=240 shared_field_solid=650 independent_union_solid=696 first_frontier_overlap=8 first_state_difference=13 first_shape_difference=74 direct_evals=9605520 recompute_evals=2479893 max_corrected=17263 max_frontier=24057 cache_entries=4116306 cache_frontier_entries=4545432 cache_logical_bytes=67577400 cache_evals=4545432 gross=Flow { supplied: 0, released: 0 }
+RUN 0: pairs=6 setup_ms=57.251 direct_ms=129.200 cached_pair_ms=34.048 direct_evals=14066640 interaction_evals=769758 cached_records=3459856 cached_logical_bytes=28075472
+RUN 1: pairs=6 setup_ms=56.124 direct_ms=126.359 cached_pair_ms=33.913 direct_evals=14066640 interaction_evals=769758 cached_records=3459856 cached_logical_bytes=28075472
+RUN 2: pairs=6 setup_ms=57.112 direct_ms=125.430 cached_pair_ms=34.099 direct_evals=14066640 interaction_evals=769758 cached_records=3459856 cached_logical_bytes=28075472
+RUN 3: pairs=6 setup_ms=57.268 direct_ms=126.084 cached_pair_ms=33.998 direct_evals=14066640 interaction_evals=769758 cached_records=3459856 cached_logical_bytes=28075472
+RUN 4: pairs=6 setup_ms=55.936 direct_ms=125.868 cached_pair_ms=34.305 direct_evals=14066640 interaction_evals=769758 cached_records=3459856 cached_logical_bytes=28075472
+RUN 5: pairs=6 setup_ms=57.116 direct_ms=126.577 cached_pair_ms=34.266 direct_evals=14066640 interaction_evals=769758 cached_records=3459856 cached_logical_bytes=28075472
+RUN 6: pairs=6 setup_ms=57.087 direct_ms=127.590 cached_pair_ms=35.425 direct_evals=14066640 interaction_evals=769758 cached_records=3459856 cached_logical_bytes=28075472
+MEDIAN setup_ms=57.112 direct_ms=126.359 cached_pair_ms=34.099 setup_plus_pair_ms=91.266
+DENSE RUN 0 pre=73.404 direct=34.955 cached=44.383 evals=1227835 full_evals=3907400 cache_bytes=37008360
+DENSE RUN 1 pre=73.379 direct=34.241 cached=44.416 evals=1227835 full_evals=3907400 cache_bytes=37008360
+DENSE RUN 2 pre=73.292 direct=34.951 cached=44.083 evals=1227835 full_evals=3907400 cache_bytes=37008360
+DENSE RUN 3 pre=72.686 direct=35.467 cached=44.810 evals=1227835 full_evals=3907400 cache_bytes=37008360
+DENSE RUN 4 pre=73.395 direct=34.671 cached=44.558 evals=1227835 full_evals=3907400 cache_bytes=37008360
+DENSE RUN 5 pre=72.399 direct=35.092 cached=44.273 evals=1227835 full_evals=3907400 cache_bytes=37008360
+DENSE RUN 6 pre=73.286 direct=35.391 cached=44.163 evals=1227835 full_evals=3907400 cache_bytes=37008360
+DENSE MEDIAN setup_ms=73.292 direct_ms=34.955 cached_pair_ms=44.383 setup_plus_pair_ms=117.496

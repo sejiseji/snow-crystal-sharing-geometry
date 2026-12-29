@@ -1,0 +1,17 @@
+PASS topology fixtures: tetrahedron accepted; point-weld (edges=0 violations, vertex=1), doubled face, reversed face and degenerate triangle rejected
+PASS close-actual-0150: cells=176 exposed_faces=936 triangles=2576 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS close-actual-0300: cells=497 exposed_faces=2652 triangles=7292 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS close-independent-0150: cells=197 exposed_faces=936 triangles=2660 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS close-independent-0300: cells=597 exposed_faces=2692 triangles=7772 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS closed-actual-0120: cells=226 exposed_faces=1200 triangles=3304 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0
+PASS closed-actual-0240: cells=650 exposed_faces=3404 triangles=9408 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS closed-independent-0120: cells=238 exposed_faces=1256 triangles=3464 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS closed-independent-0240: cells=696 exposed_faces=3352 triangles=9488 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS far-actual-0120: cells=170 exposed_faces=904 triangles=2488 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0
+PASS far-actual-0240: cells=506 exposed_faces=2680 triangles=7384 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0
+PASS far-independent-0120: cells=170 exposed_faces=904 triangles=2488 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0
+PASS far-independent-0240: cells=506 exposed_faces=2680 triangles=7384 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0
+PASS medium-actual-0180: cells=310 exposed_faces=1648 triangles=4536 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=2 volume_ok=True zero_area=0
+PASS medium-actual-0360: cells=926 exposed_faces=4976 triangles=13656 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS medium-independent-0180: cells=314 exposed_faces=1668 triangles=4592 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0
+PASS medium-independent-0360: cells=954 exposed_faces=5020 triangles=13856 topology={'edge': 0, 'orientation': 0, 'vertex': 0, 'degenerate': 0} boundary=False components=1 volume_ok=True zero_area=0

@@ -1,0 +1,2 @@
+PASS far: nonzero z0 vapor residual=441, extrema=-44.98438..0.00391 finite vapor units, palette maxabs=44.98438
+PASS close: nonzero z0 vapor residual=1844, extrema=-44.92578..39.00781 finite vapor units, palette maxabs=44.92578

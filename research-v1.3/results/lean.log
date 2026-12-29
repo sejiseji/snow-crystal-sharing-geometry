@@ -1,0 +1,3 @@
+'ECS.patchExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ECS.localChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ECS.fluxOutside' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,274 @@
+[
+  {
+    "name": "close-actual-0150",
+    "solid": 176,
+    "triangles": 2576,
+    "exposed_faces": 936,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "close-actual-0300",
+    "solid": 497,
+    "triangles": 7292,
+    "exposed_faces": 2652,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "close-independent-0150",
+    "solid": 197,
+    "triangles": 2660,
+    "exposed_faces": 936,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "close-independent-0300",
+    "solid": 597,
+    "triangles": 7772,
+    "exposed_faces": 2692,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "closed-actual-0120",
+    "solid": 226,
+    "triangles": 3304,
+    "exposed_faces": 1200,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 2,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "closed-actual-0240",
+    "solid": 650,
+    "triangles": 9408,
+    "exposed_faces": 3404,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "closed-independent-0120",
+    "solid": 238,
+    "triangles": 3464,
+    "exposed_faces": 1256,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "closed-independent-0240",
+    "solid": 696,
+    "triangles": 9488,
+    "exposed_faces": 3352,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "far-actual-0120",
+    "solid": 170,
+    "triangles": 2488,
+    "exposed_faces": 904,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 2,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "far-actual-0240",
+    "solid": 506,
+    "triangles": 7384,
+    "exposed_faces": 2680,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 2,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "far-independent-0120",
+    "solid": 170,
+    "triangles": 2488,
+    "exposed_faces": 904,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 2,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "far-independent-0240",
+    "solid": 506,
+    "triangles": 7384,
+    "exposed_faces": 2680,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 2,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "medium-actual-0180",
+    "solid": 310,
+    "triangles": 4536,
+    "exposed_faces": 1648,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 2,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "medium-actual-0360",
+    "solid": 926,
+    "triangles": 13656,
+    "exposed_faces": 4976,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "medium-independent-0180",
+    "solid": 314,
+    "triangles": 4592,
+    "exposed_faces": 1668,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  },
+  {
+    "name": "medium-independent-0360",
+    "solid": 954,
+    "triangles": 13856,
+    "exposed_faces": 5020,
+    "topology": {
+      "edge": 0,
+      "orientation": 0,
+      "vertex": 0,
+      "degenerate": 0
+    },
+    "touches_boundary": false,
+    "components": 1,
+    "volume_ok": true,
+    "zero_area": 0,
+    "accepted": true
+  }
+]

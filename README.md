@@ -38,3 +38,10 @@ The first 240 simulation steps are identical and subsequent conditions vary. The
 | Proper adjacency coloring | Growth-epoch coloring |
 | --- | --- |
 | ![Three-color](research-v1.2-color/results/captures/fern-lattice.png) | ![Growth epochs](research-v1.2-color/results/captures/fern-epoch.png) |
+
+
+## Extension v1.3: Environmental Composition Sharing (ECS)
+
+[Definitions, implementation and validation](research-v1.3/README.md). Reuses isolated crystal trajectories and recomputes exact interaction regions in a shared stationary vapor environment. Equal visible shape can conceal different vapor states; dense interactions can reverse the performance benefit.
+
+![Independent versus coupled crystal growth](research-v1.3/results/captures/close-1-top.png)

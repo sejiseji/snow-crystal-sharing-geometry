@@ -124,3 +124,10 @@ Lean4 38定理（v0.1/v0.2/v0.3の基礎24、境界・差分10、表面4）。�
 | 隣接3色 | 成長履歴3区分 |
 | --- | --- |
 | ![隣接3色](research-v1.2-color/results/captures/fern-lattice.png) | ![成長履歴3区分](research-v1.2-color/results/captures/fern-epoch.png) |
+
+
+## 拡張 v1.3：環境合成共有（ECS）
+
+[環境合成・非干渉と交差補正の定義・独立検証](research-v1.3/README.ja.md)。単独結晶の計算履歴を保持し、共通蒸気場で影響し合う候補だけを厳密に再計算します。形状が同じでも内部蒸気が異なる反例と、密な相互作用での性能逆転も公開しています。
+
+![独立生成の合成と共通蒸気場の比較](research-v1.3/results/captures/close-1-top.png)

@@ -1,0 +1,7 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M4 Pro
+
+MODEL close t=300 actual=497.0 independent=597.0 scale=0.14078947368421
+MODEL medium t=360 actual=926.0 independent=954.0 scale=0.09553571428571
+MODEL medium t=180 actual=310.0 independent=314.0 scale=0.09553571428571
+INTERACTION PASS scenario, time, view controls; identical comparison scale

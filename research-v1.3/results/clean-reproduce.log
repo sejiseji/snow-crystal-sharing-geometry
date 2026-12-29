@@ -1,0 +1,19 @@
+PASS lean-BoundaryDelta
+PASS lean-Composition
+PASS lean-Facets
+PASS lean-LocalDelta
+PASS lean-Sharing
+PASS lean-Surface
+PASS rust-debug
+PASS rust-release
+PASS composition
+PASS oracle-rust
+PASS oracle
+PASS mesh
+PASS compare-mesh
+PASS vapor-plot
+PASS godot-import
+PASS godot-render
+PASS godot-interaction
+PASS godot-plot
+PASS 33 deterministic OBJ/MTL hashes and all independent checks
