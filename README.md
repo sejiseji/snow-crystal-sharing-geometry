@@ -5,6 +5,19 @@
 
 [日本語](README.ja.md) · [MIT License](LICENSE)
 
+## Visual guide (v1.0–v2.0)
+
+Five diagrams explain how the finite crystal model shares rotation, histories, color, environment and meshes.
+
+![Framework and roadmap](docs/media/01-framework-en.png)
+
+- [Exact rotational sharing and six core operations](docs/media/02-exact-sharing-en.png)
+- [History, color and environment](docs/media/03-history-color-environment-en.png)
+- [Growth, thaw and bounded LOD](docs/media/04-growth-thaw-lod-en.png)
+- [Adaptive selection and Godot integration](docs/media/05-adaptive-godot-en.png)
+
+Crystal images are crops of existing verified Godot captures; vector diagrams are conceptual. Physical calibration and performance generalization are not established. [Sources and reproduction](docs/media/README.md).
+
 ## Crystal gallery (v1.0)
 
 Actual Godot renders of the verified meshes, not generated illustrations.

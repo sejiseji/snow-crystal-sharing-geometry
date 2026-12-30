@@ -6,6 +6,19 @@
 
 [English](README.md) · [MIT License](LICENSE)
 
+## 図解資料（v1.0〜v2.0）
+
+有限結晶モデルの回転・履歴・色・環境・メッシュ共有のしくみを5枚で整理しました。
+
+![全体の定義体系](docs/media/01-framework-ja.png)
+
+- [回転軌道共有と6つの基礎演算](docs/media/02-exact-sharing-ja.png)
+- [成長履歴・色・環境合成](docs/media/03-history-color-environment-ja.png)
+- [成長・融解・距離上限付きLOD](docs/media/04-growth-thaw-lod-ja.png)
+- [適応型方式選択とGodot統合](docs/media/05-adaptive-godot-ja.png)
+
+結晶画像は既存の検査済みGodot実描画をトリミングしたもの、ベクトル図は概念図です。自然界の雪との定量比較や性能の一般化は未検証です。 [出典・図版の再現方法](docs/media/README.md)。
+
 ## 結晶ギャラリー（v1.0）
 
 検査済みのメッシュをGodotで実際に描画しています。画像生成モデルで作った結晶イラストではありません。
