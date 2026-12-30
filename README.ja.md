@@ -6,6 +6,8 @@
 
 [English](README.md) · [MIT License](LICENSE)
 
+**[図解・結晶ギャラリー・各版の定義と再現（1ページ）](https://sejiseji.github.io/snow-crystal-sharing-geometry/)**
+
 ## 図解資料（v1.0〜v2.0）
 
 有限結晶モデルの回転・履歴・色・環境・メッシュ共有のしくみを5枚で整理しました。

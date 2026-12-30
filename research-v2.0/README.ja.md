@@ -1,7 +1,7 @@
 # 雪結晶共有幾何（SCSG）v2.0 — Godot実用統合研究版
 [English](README.md) · [MIT](LICENSE)
 
-[図解資料：v1.0〜v2.0](../docs/media/README.md) ｜ [適応型方式選択とGodot統合の図解](../docs/media/05-adaptive-godot-ja.png)
+[図解・結晶ギャラリー・各版の定義と再現（1ページ）](https://sejiseji.github.io/snow-crystal-sharing-geometry/) ｜ [適応型方式選択とGodot統合の図解](../docs/media/05-adaptive-godot-ja.png)
 
 有限整数格子上の六回対称性・局所性・共通環境を利用して、生成した雪結晶をゲームで扱うための再利用可能な最小実装。自然界の結晶を定量予測する物理ソルバーではない。
 

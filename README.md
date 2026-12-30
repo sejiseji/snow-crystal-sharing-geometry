@@ -5,6 +5,8 @@
 
 [日本語](README.ja.md) · [MIT License](LICENSE)
 
+**[Visual guide, crystal gallery and release definitions in one page](https://sejiseji.github.io/snow-crystal-sharing-geometry/index.en.html)**
+
 ## Visual guide (v1.0–v2.0)
 
 Five diagrams explain how the finite crystal model shares rotation, histories, color, environment and meshes.
