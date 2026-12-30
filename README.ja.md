@@ -8,6 +8,30 @@
 
 **[図解・結晶ギャラリー・各版の定義と再現（1ページ）](https://sejiseji.github.io/snow-crystal-sharing-geometry/)**
 
+## 生成結果（Godot実描画）
+
+有限格子モデルの成長規則から作った3D結晶です。検査済みメッシュの実描画であり、生成AIによるイラストではありません。
+
+| 枝状結晶（v1.0） | 成長履歴の三色表示（v1.2） |
+| --- | --- |
+| ![枝状結晶](docs/images/fern.png) | ![成長履歴の三色](research-v1.2-color/results/captures/fern-epoch.png) |
+| 層状結晶（v1.0） | 板状から柱状への成長（v1.0） |
+| ![層状結晶](docs/images/layered.png) | ![板状から柱状への成長](docs/images/plate-to-column.png) |
+| 柱状結晶（v1.0） | 薄板状結晶（v1.0） |
+| ![柱状結晶](docs/images/column.png) | ![薄板状結晶](docs/images/thin-plate.png) |
+
+![枝状6種の同一縮尺比較](docs/images/fern-variants.png)
+
+| Godot統合：三色の立体結晶（v2.0） | 16個の同一Mesh参照（v2.0） |
+| --- | --- |
+| ![立体結晶を表示したGodotの実画面](research-v2.0/results/captures/layered-angle.png) | ![16個を配置したGodotの実画面](research-v2.0/results/captures/sixteen-instances.png) |
+
+**[結晶ギャラリーを開く](https://sejiseji.github.io/snow-crystal-sharing-geometry/#watch)** · [薄板状の画像](docs/images/thin-plate.png) · [v1.0全メッシュ](game/models) · [固定版v1.0タグ](https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/v1.0)
+
+個別画像は画角に合わせて表示縮尺を調整し、枝状6種の比較画像は同一縮尺で表示しています。自然界の雪との定量比較や実ゲームのFPSは未検証です。
+
+雪の結晶に見られる六回対称性と成長の局所性を、同一計算の再利用・境界収支・表面差分に結び付ける。ゲーム内で実際の3Dメッシュとして扱うことを目標とする。自然界の雪の成長を定量予測する物理ソルバーではない。既存の結晶成長研究を置き換えるものでも、新規性・特許性を立証するものでもない。
+
 ## 図解資料（v1.0〜v2.0）
 
 有限結晶モデルの回転・履歴・色・環境・メッシュ共有のしくみを5枚で整理しました。
@@ -21,23 +45,6 @@
 
 結晶画像は既存の検査済みGodot実描画をトリミングしたもの、ベクトル図は概念図です。自然界の雪との定量比較や性能の一般化は未検証です。 [出典・図版の再現方法](docs/media/README.md)。
 
-## 結晶ギャラリー（v1.0）
-
-検査済みのメッシュをGodotで実際に描画しています。画像生成モデルで作った結晶イラストではありません。
-
-![枝状6種の同一縮尺比較](docs/images/fern-variants.png)
-
-| 枝状 | 柱状 |
-| --- | --- |
-| ![枝状結晶](docs/images/fern.png) | ![柱状結晶](docs/images/column.png) |
-| 層状 | 板状から柱状への成長 |
-| ![層状結晶](docs/images/layered.png) | ![板状から柱状への成長](docs/images/plate-to-column.png) |
-
-[薄板状の画像](docs/images/thin-plate.png) · [v1.0全メッシュ](game/models) · [固定版v1.0タグ](https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/v1.0)
-
-個別画像は画角に合わせて表示縮尺を調整し、枝状6種の比較画像は同一縮尺で表示しています。
-
-雪の結晶に見られる六回対称性と成長の局所性を、同一計算の再利用・境界収支・表面差分に結び付ける。ゲーム内で実際の3Dメッシュとして扱うことを目標とする。自然界の雪の成長を定量予測する物理ソルバーではない。既存の結晶成長研究を置き換えるものでも、新規性・特許性を立証するものでもない。
 
 ## 1. 共通定義（有限整数モデル）
 
