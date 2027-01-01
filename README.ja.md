@@ -32,6 +32,27 @@
 
 雪の結晶に見られる六回対称性と成長の局所性を、同一計算の再利用・境界収支・表面差分に結び付ける。ゲーム内で実際の3Dメッシュとして扱うことを目標とする。自然界の雪の成長を定量予測する物理ソルバーではない。既存の結晶成長研究を置き換えるものでも、新規性・特許性を立証するものでもない。
 
+<!-- research-presentation-summary -->
+
+## 研究の要点
+
+**六回対称と局所性から、共有できる結晶形状を生成する。**
+
+| 確認したこと・限界 | 内容 |
+|---|---|
+| 証左・条件 | v2.0で46メッシュを検証。Lean 81定理・Rust 49テスト（個別契約の検証）。 [固定版の証左](https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/907770a4d26bc6f34ea646c6686d2921b443f938/research-v2.0/README.ja.md) |
+| 適用限界 | 自然界の雪の定量予測ではない。物理校正、実ゲームFPSは未検証。 |
+
+[![共有計算の概念図](docs/presentation/overview-ja.svg)](https://sejiseji.github.io/snow-crystal-sharing-geometry/index.html#research-model)
+
+*概念図：回転軌道や局所変化を利用して、有限モデルから表示用の結晶メッシュへ展開する。*
+
+[図と動画を読む](https://sejiseji.github.io/snow-crystal-sharing-geometry/index.html#watch) · [検証と限界](https://sejiseji.github.io/snow-crystal-sharing-geometry/index.html#definitions) · [定義と構成](https://sejiseji.github.io/snow-crystal-sharing-geometry/index.html#guide)
+
+[資料設計の方針・参考資料](docs/PRESENTATION-DESIGN.md)
+
+<!-- /research-presentation-summary -->
+
 ## 図解資料（v1.0〜v2.0）
 
 有限結晶モデルの回転・履歴・色・環境・メッシュ共有のしくみを5枚で整理しました。

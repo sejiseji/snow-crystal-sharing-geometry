@@ -1,14 +1,19 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>雪結晶共有幾何（SCSG）</title><link rel="stylesheet" href="site.css"><script src="site.js" defer></script></head><body>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>雪結晶共有幾何（SCSG）</title><link rel="stylesheet" href="site.css"><script src="site.js" defer></script><link rel="stylesheet" href="presentation.css"></head><body data-research="snow">
 <header><div class="top"><a href="https://github.com/sejiseji/snow-crystal-sharing-geometry">GitHub / MIT</a><a href="index.en.html">English</a></div>
 <h1>雪結晶共有幾何（SCSG）</h1>
-<p class="subtitle">六回対称性と局所性を利用して、雪の結晶を有限格子で生成・共有し、ゲームの3Dメッシュへ展開する研究です。</p>
-<p class="small">最新版 v2.0 · Lean 81定理・Rust 49テスト・46メッシュを検証（個別契約の検証）。自然界の雪の定量予測・物理校正・ゲームFPS保証は未検証です。</p>
-<nav aria-label="ページ内"><a href="#watch">結晶を見る</a> <a href="#guide">図解</a> <a href="#definitions">定義・再現</a></nav></header><main>
-<section id="watch"><h2>結晶を見る</h2><p>公開済みのGodot実描画です。生成AIのイラストではありません。</p><div class="grid">
+<p class="subtitle">六回対称と局所性から、共有できる結晶形状を生成する。</p>
+
+<details class="research-toc" open><summary>目次</summary><nav aria-label="ページ内"><a href="#watch">結晶を見る</a> <a href="#guide">図解</a> <a href="#definitions">定義・再現</a></nav></details></header><main>
+<section id="watch"><h2>結晶を見る</h2>
+<div class="research-lead"><figure class="card"><a href="media/watch/single-480.png"><img src="media/watch/single-480.png" alt="三色の枝状結晶・Godot実画面（v2.0）" loading="lazy"></a><figcaption>三色の枝状結晶・Godot実画面（v2.0）<br><span class="comparison-source">Godot実描画の表示例。物理的な雪の再現ではない。 <a href="https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/907770a4d26bc6f34ea646c6686d2921b443f938/docs/media/watch/README.md">固定版の出典</a></span></figcaption></figure>
+<aside class="research-summary" aria-label="研究の要点">
+<p class="lead-claim">六回対称と局所性から、共有できる結晶形状を生成する。</p><dl><dt>主な証左・確認条件</dt><dd>v2.0で46メッシュを検証。Lean 81定理・Rust 49テスト（個別契約の検証）。 <a href="#definitions">検証を見る</a> · <a href="https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/907770a4d26bc6f34ea646c6686d2921b443f938/research-v2.0/README.ja.md">固定版</a></dd></dl>
+<p class="lead-limit"><strong>適用限界：</strong>自然界の雪の定量予測ではない。物理校正、実ゲームFPSは未検証。</p>
+<div class="links"><a href="#guide">定義・全体構成</a></div></aside></div><div class="research-flow" id="research-model"><h3>計算の見取り図</h3><ol class="process"><li><strong>入力</strong><span>有限六角格子・成長規則</span></li><li><strong>共有</strong><span>回転軌道、局所差分、履歴</span></li><li><strong>展開</strong><span>検査済みの個別3D結晶メッシュ</span></li></ol><p>概念図：回転軌道や局所変化を利用して、有限モデルから表示用の結晶メッシュへ展開する。 <a href="presentation/overview-ja.svg">図版</a></p></div><p class="research-context">六回対称性と局所性を利用して、雪の結晶を有限格子で生成・共有し、ゲームの3Dメッシュへ展開する研究です。</p><p class="small">最新版 v2.0 · Lean 81定理・Rust 49テスト・46メッシュを検証（個別契約の検証）。自然界の雪の定量予測・物理校正・ゲームFPS保証は未検証です。</p><p>公開済みのGodot実描画です。生成AIのイラストではありません。</p><div class="grid">
 <figure class="card"><a href="images/fern.png"><img src="images/fern.png" alt="枝状結晶（v1.0）"></a><figcaption>枝状結晶（v1.0）</figcaption></figure>
 <figure class="card"><a href="images/fern-variants.png"><img src="images/fern-variants.png" alt="枝状6種の同一縮尺比較（v1.0）"></a><figcaption>枝状6種の同一縮尺比較（v1.0）</figcaption></figure>
-<figure class="card"><a href="media/watch/single-480.png"><img src="media/watch/single-480.png" alt="三色の枝状結晶・Godot実画面（v2.0）" loading="lazy"></a><figcaption>三色の枝状結晶・Godot実画面（v2.0）</figcaption></figure>
+
 <figure class="card"><a href="media/watch/layered-angle.png"><img src="media/watch/layered-angle.png" alt="立体結晶・Godot実画面（v2.0）" loading="lazy"></a><figcaption>立体結晶・Godot実画面（v2.0）</figcaption></figure>
 <figure class="card"><a href="media/watch/sixteen-instances.png"><img src="media/watch/sixteen-instances.png" alt="16個の同一Mesh参照（v2.0）" loading="lazy"></a><figcaption>16個の同一Mesh参照（v2.0）</figcaption></figure>
 <figure class="card"><a href="images/plate-to-column.png"><img src="images/plate-to-column.png" alt="板状から柱状への成長（v1.0）" loading="lazy"></a><figcaption>板状から柱状への成長（v1.0）</figcaption></figure>
@@ -32,4 +37,4 @@
 <article class="card"><h3>v2.0 Godot実用統合</h3><div class="links"><a href="https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/main/research-v2.0/README.ja.md">定義・詳細稿</a><a href="https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/main/research-v2.0/results">検証ログ</a><a href="https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/main/research-v2.0/reproduce.py">再現スクリプト</a><a href="https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/main/research-v2.0/theory">Lean定義・証明</a></div></article>
 </div><p class="note">v2.0はGodotからRustのローカルバッチを呼び出す研究実装です。再生時の毎フレーム物理計算、実物理への校正、移植性・実時間保証は確認していません。v1.1・v1.2の公開定義は保持しますが、v2.0デモは分岐バンクと層別回転復号を直接統合していません。</p>
 <div class="links"><a href="https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/v1.0">固定版 v1.0</a><a href="https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/v2.0">固定版 v2.0</a><a href="https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/main/LICENSE">MIT License</a></div></section></main>
-<footer>雪結晶共有幾何 · 有限モデルの研究 · MIT公開 · <a href="https://github.com/sejiseji/snow-crystal-sharing-geometry">GitHub</a></footer></body></html>
+<footer>雪結晶共有幾何 · 有限モデルの研究 · MIT公開 · <a href="https://github.com/sejiseji/snow-crystal-sharing-geometry">GitHub</a><p class="research-design-credit">資料構成・視覚設計の参考：<a href="https://web.cshe.nagoya-u.ac.jp/publication/handbook/img/design_fundation.pdf">名古屋大学高等教育研究センター『研究を視覚に伝える 学術情報デザインの基礎［増補改訂版］』</a>。研究の定義・数値の根拠とは区別しています。</p></footer><script>if(matchMedia("(max-width:700px)").matches){document.querySelector(".research-toc").open=false;}</script></body></html>

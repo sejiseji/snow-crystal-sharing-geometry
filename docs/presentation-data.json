@@ -1,0 +1,57 @@
+{
+  "key": "snow",
+  "accent": "#216774",
+  "tint": "#eef7f8",
+  "section": "watch",
+  "media": "media/watch/single-480.png",
+  "ja": {
+    "claim": "六回対称と局所性から、共有できる結晶形状を生成する。",
+    "proof": "v2.0で46メッシュを検証。Lean 81定理・Rust 49テスト（個別契約の検証）。",
+    "limit": "自然界の雪の定量予測ではない。物理校正、実ゲームFPSは未検証。",
+    "evidence": "#definitions",
+    "details": "#guide",
+    "steps": [
+      [
+        "入力",
+        "有限六角格子・成長規則"
+      ],
+      [
+        "共有",
+        "回転軌道、局所差分、履歴"
+      ],
+      [
+        "展開",
+        "検査済みの個別3D結晶メッシュ"
+      ]
+    ],
+    "flow_caption": "概念図：回転軌道や局所変化を利用して、有限モデルから表示用の結晶メッシュへ展開する。",
+    "fixed_evidence": "https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/907770a4d26bc6f34ea646c6686d2921b443f938/research-v2.0/README.ja.md",
+    "visual_source": "https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/907770a4d26bc6f34ea646c6686d2921b443f938/docs/media/watch/README.md",
+    "comparison_scope": "Godot実描画の表示例。物理的な雪の再現ではない。"
+  },
+  "en": {
+    "claim": "Generate shareable crystal geometry from sixfold symmetry and locality.",
+    "proof": "V2.0 verified 46 meshes, 81 Lean theorems and 49 Rust tests (individual contracts).",
+    "limit": "Not quantitative prediction of natural snow; physical calibration and game FPS remain unverified.",
+    "evidence": "#definitions",
+    "details": "#guide",
+    "steps": [
+      [
+        "Input",
+        "Finite hexagonal lattice and growth rules"
+      ],
+      [
+        "Share",
+        "Rotation orbits, local differences and history"
+      ],
+      [
+        "Expand",
+        "Checked individual 3D crystal meshes"
+      ]
+    ],
+    "flow_caption": "Concept diagram: use rotation orbits and local updates to expand a finite model into renderable crystal meshes.",
+    "fixed_evidence": "https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/907770a4d26bc6f34ea646c6686d2921b443f938/research-v2.0/README.md",
+    "visual_source": "https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/907770a4d26bc6f34ea646c6686d2921b443f938/docs/media/watch/README.md",
+    "comparison_scope": "Actual Godot rendering, not physical reproduction of natural snow."
+  }
+}
