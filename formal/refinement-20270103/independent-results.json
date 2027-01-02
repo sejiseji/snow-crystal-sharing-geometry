@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "counts": {
+    "graphs": 4915,
+    "conditions": 22208,
+    "candidate_partitions": 54210,
+    "stable_refinements": 26625,
+    "projected_pair_types": 27860,
+    "strict_rounds": 16204,
+    "max_strict_rounds": 2,
+    "seed_edits": 180,
+    "order_permutations": 90
+  },
+  "negatives": {
+    "axis": true,
+    "multiplicity": true,
+    "none_some": true,
+    "missing_arity": true,
+    "seed_recertification": true,
+    "label_renumbering": true
+  }
+}

@@ -1,0 +1,12 @@
+'PartitionRefinement.split_refines' does not depend on any axioms
+'PartitionRefinement.stable_iff_fixed' does not depend on any axioms
+'PartitionRefinement.projected_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRefinement.projected_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRefinement.signature_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRefinement.finer_stays_finer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRefinement.all_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRefinement.refines_trans' does not depend on any axioms
+'PartitionRefinement.stage_refines_seed' does not depend on any axioms
+'PartitionRefinement.coarsest_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionRefinement.strict_growth' depends on axioms: [propext, Quot.sound]
+'PartitionRefinement.termination_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

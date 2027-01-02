@@ -1,0 +1,203 @@
+{
+  "by_case": {
+    "z0_all_seed_partitions": {
+      "candidates": 19302,
+      "conditions": 877,
+      "final_classes": 5715,
+      "projections": 2430,
+      "rounds": 1050,
+      "seed_classes": 3263,
+      "stable": 1115
+    },
+    "z1_edited_restore": {
+      "candidates": 9440,
+      "conditions": 30,
+      "final_classes": 630,
+      "projections": 0,
+      "rounds": 30,
+      "seed_classes": 500,
+      "stable": 30
+    },
+    "z1_edited_split": {
+      "candidates": 2230,
+      "conditions": 30,
+      "final_classes": 630,
+      "projections": 0,
+      "rounds": 30,
+      "seed_classes": 530,
+      "stable": 30
+    },
+    "z1_horizontal_mirror": {
+      "candidates": 512,
+      "conditions": 1,
+      "final_classes": 12,
+      "projections": 18,
+      "rounds": 0,
+      "seed_classes": 12,
+      "stable": 2
+    },
+    "z1_horizontal_mirror_edit": {
+      "candidates": 256,
+      "conditions": 1,
+      "final_classes": 21,
+      "projections": 0,
+      "rounds": 4,
+      "seed_classes": 13,
+      "stable": 1
+    },
+    "z1_typed_seed": {
+      "candidates": 9440,
+      "conditions": 30,
+      "final_classes": 630,
+      "projections": 0,
+      "rounds": 30,
+      "seed_classes": 500,
+      "stable": 30
+    },
+    "z1_vertical_mirror": {
+      "candidates": 128,
+      "conditions": 1,
+      "final_classes": 14,
+      "projections": 14,
+      "rounds": 0,
+      "seed_classes": 14,
+      "stable": 2
+    },
+    "z1_vertical_mirror_edit": {
+      "candidates": 64,
+      "conditions": 1,
+      "final_classes": 21,
+      "projections": 0,
+      "rounds": 2,
+      "seed_classes": 15,
+      "stable": 1
+    },
+    "z2_edited_restore": {
+      "candidates": 9440,
+      "conditions": 30,
+      "final_classes": 1050,
+      "projections": 0,
+      "rounds": 30,
+      "seed_classes": 920,
+      "stable": 30
+    },
+    "z2_edited_split": {
+      "candidates": 2230,
+      "conditions": 30,
+      "final_classes": 1050,
+      "projections": 0,
+      "rounds": 30,
+      "seed_classes": 950,
+      "stable": 30
+    },
+    "z2_horizontal_mirror": {
+      "candidates": 32768,
+      "conditions": 1,
+      "final_classes": 20,
+      "projections": 30,
+      "rounds": 0,
+      "seed_classes": 20,
+      "stable": 2
+    },
+    "z2_horizontal_mirror_edit": {
+      "candidates": 16384,
+      "conditions": 1,
+      "final_classes": 35,
+      "projections": 0,
+      "rounds": 6,
+      "seed_classes": 21,
+      "stable": 1
+    },
+    "z2_typed_seed": {
+      "candidates": 9440,
+      "conditions": 30,
+      "final_classes": 1050,
+      "projections": 0,
+      "rounds": 30,
+      "seed_classes": 920,
+      "stable": 30
+    },
+    "z2_vertical_mirror": {
+      "candidates": 16384,
+      "conditions": 1,
+      "final_classes": 21,
+      "projections": 28,
+      "rounds": 0,
+      "seed_classes": 21,
+      "stable": 2
+    },
+    "z2_vertical_mirror_edit": {
+      "candidates": 8192,
+      "conditions": 1,
+      "final_classes": 35,
+      "projections": 0,
+      "rounds": 3,
+      "seed_classes": 22,
+      "stable": 1
+    }
+  },
+  "conditions": 1065,
+  "negative": {
+    "axis_blind": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    "axis_blind_typed_signatures": [
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "dropping_repeated_labels": [
+      [
+        -2,
+        1,
+        -1
+      ],
+      [
+        -2,
+        0,
+        -1
+      ]
+    ]
+  },
+  "totals": {
+    "candidates": 136210,
+    "max_strict_rounds": 6,
+    "projections": 2520,
+    "rounds": 1245,
+    "stable": 1307
+  }
+}

@@ -1,5 +1,7 @@
 # Snow Crystal Sharing Geometry (SCSG)
 
+**Refinement certificate supplement:** [12 Lean theorem declarations: stable and coarsest seed refinement, finite bound](formal/refinement-20270103/README.md).
+
 **v2.2 research supplement (not a runtime replacement):** [Typed equitable refinement, 8 Lean theorem declarations, direct state and gross-flow parity](research-v2.2-equitable/README.md).
 
 **v2.1 research supplement (not a runtime replacement):** [Partial rotational symmetry, exact refinement, Lean 18 theorems and benchmarks](research-v2.1-subgroups/README.md).
