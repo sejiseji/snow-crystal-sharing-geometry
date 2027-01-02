@@ -1,0 +1,24 @@
+{
+  "source_commit": "300dd6c36d0c930c0e02850bafa9aed91e62ff60",
+  "lean": "Lean 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release",
+  "existing_files": [
+    "research-v2.0/theory/Adaptive.lean",
+    "research-v2.0/theory/BoundaryDelta.lean",
+    "research-v2.0/theory/Composition.lean",
+    "research-v2.0/theory/DynamicBank.lean",
+    "research-v2.0/theory/Facets.lean",
+    "research-v2.0/theory/GameMesh.lean",
+    "research-v2.0/theory/LocalDelta.lean",
+    "research-v2.0/theory/Lod.lean",
+    "research-v2.0/theory/Reversible.lean",
+    "research-v2.0/theory/Sharing.lean",
+    "research-v2.0/theory/Surface.lean",
+    "research-v1.2-color/theory/TripleColor.lean"
+  ],
+  "existing_theorem_declarations": 112,
+  "existing_lean_exit": 0,
+  "existing_lean_log_no_sorryAx": true,
+  "existing_rust_tests": 49,
+  "existing_rust_failures": 0,
+  "scope": "Existing Lean files re-run individually; declaration count in source, printed axiom audits checked; pre-existing formalization is not a Rust-code proof"
+}

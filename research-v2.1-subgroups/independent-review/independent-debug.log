@@ -1,0 +1,9 @@
+   Compiling scsg-subgroups v2.1.0 (/Users/toytoytoy330/research/sharing-geometry-overnight-20270103/snow/review/candidate)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running tests/independent_review.rs (target/debug/build/scsg-subgroups/e291e08e695f62b5/out/independent_review-e291e08e695f62b5)
+
+running 1 test
+test exhaustive_orbits_and_edits ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+

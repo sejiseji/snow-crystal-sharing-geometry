@@ -1,5 +1,7 @@
 # Snow Crystal Sharing Geometry (SCSG)
 
+**v2.1 research supplement (not a runtime replacement):** [Partial rotational symmetry, exact refinement, Lean 18 theorems and benchmarks](research-v2.1-subgroups/README.md).
+
 **Latest v2.0:** [Godot integration release and startup](research-v2.0/README.md) · [Fixed tag](https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/v2.0). The root code and base specification retain v1.0. Extensions are in separate directories.
 
 

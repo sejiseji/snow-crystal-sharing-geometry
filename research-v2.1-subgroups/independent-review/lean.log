@@ -1,0 +1,18 @@
+'SCSGSubgroups.rot_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SCSGSubgroups.rot_one_fixed' depends on axioms: [propext, Quot.sound]
+'SCSGSubgroups.rot_two_fixed' depends on axioms: [propext, Quot.sound]
+'SCSGSubgroups.rot_three_fixed' depends on axioms: [propext, Quot.sound]
+'SCSGSubgroups.invariant_power' does not depend on any axioms
+'SCSGSubgroups.invariant_two_three' does not depend on any axioms
+'SCSGSubgroups.invariant_step' depends on axioms: [Quot.sound]
+'SCSGSubgroups.pack_decode' does not depend on any axioms
+'SCSGSubgroups.decode_class_invariant' depends on axioms: [propext]
+'SCSGSubgroups.decode_refinement' depends on axioms: [propext]
+'SCSGSubgroups.nested_class_invariant' does not depend on any axioms
+'SCSGSubgroups.edit_affected_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SCSGSubgroups.refine_and_edit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SCSGSubgroups.quotient_local' does not depend on any axioms
+'SCSGSubgroups.constant_sum' depends on axioms: [propext]
+'SCSGSubgroups.sum_append_int' depends on axioms: [propext]
+'SCSGSubgroups.partition_sum' depends on axioms: [propext]
+'SCSGSubgroups.gross_ledger' depends on axioms: [propext]

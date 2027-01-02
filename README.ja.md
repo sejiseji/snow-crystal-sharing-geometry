@@ -1,5 +1,7 @@
 # 雪結晶共有幾何 / Snow Crystal Sharing Geometry (SCSG)
 
+**v2.1研究補足（実行版の置換ではない）：** [部分回転対称・厳密細分化・Lean 18定理・速度比較](research-v2.1-subgroups/README.ja.md)。
+
 **最新 v2.0:** [Godot実用統合研究版・起動手順](research-v2.0/README.ja.md) ｜ [固定版タグ](https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/v2.0)。下記の基礎定義・ルートのコードはv1.0のまま保持。各拡張は独立したサブディレクトリにあります。
 
 **有限モデル研究版 — ゲーム用三次元造形生成基盤**
