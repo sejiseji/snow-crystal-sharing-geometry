@@ -66,6 +66,18 @@
       "href": "https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/7b0699a1dbe8a7e1e1cd34d047c9f2ec91450054/research-v2.2-equitable",
       "ja": "v2.2 型別等分割",
       "en": "v2.2 Typed equitable refinement"
+    },
+    {
+      "target": "summary",
+      "href": "https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/326fe5b7b1637c74861c450003fc905811ee457c/formal/refinement-20270103",
+      "ja": "等分割細分化の形式証明",
+      "en": "Typed partition refinement proof"
+    },
+    {
+      "target": "summary",
+      "href": "https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/836aa9c21a0963ddd7f3369323b0311f79692ab5/formal/verification-20270103",
+      "ja": "Lean一括再検証（対象・全公理一覧）",
+      "en": "Reproduce selected Lean proof audit"
     }
   ]
 }
