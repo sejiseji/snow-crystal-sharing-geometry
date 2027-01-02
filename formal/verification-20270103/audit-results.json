@@ -1,0 +1,142 @@
+{
+  "version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "proof_files": 3,
+  "theorems": 38,
+  "proofs": [
+    {
+      "path": "formal/refinement-20270103/theory/Refinement.lean",
+      "sha256": "a400c96d994f377f416bd4656c8e7de347599d5f02c6172adc11710f61060a8c",
+      "theorems": 12,
+      "axioms_by_theorem": {
+        "PartitionRefinement.split_refines": [],
+        "PartitionRefinement.stable_iff_fixed": [],
+        "PartitionRefinement.projected_label": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PartitionRefinement.projected_slots": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PartitionRefinement.signature_projection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PartitionRefinement.finer_stays_finer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PartitionRefinement.all_stages": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PartitionRefinement.refines_trans": [],
+        "PartitionRefinement.stage_refines_seed": [],
+        "PartitionRefinement.coarsest_stable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PartitionRefinement.strict_growth": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PartitionRefinement.termination_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "research-v2.1-subgroups/theory/Subgroups.lean",
+      "sha256": "3fdb05d5d97c90c139b8d14d2a72f2ec8ee9bd03467cf32fdb77231cb9e7bd4f",
+      "theorems": 18,
+      "axioms_by_theorem": {
+        "SCSGSubgroups.rot_six": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SCSGSubgroups.rot_one_fixed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SCSGSubgroups.rot_two_fixed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SCSGSubgroups.rot_three_fixed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SCSGSubgroups.invariant_power": [],
+        "SCSGSubgroups.invariant_two_three": [],
+        "SCSGSubgroups.invariant_step": [
+          "Quot.sound"
+        ],
+        "SCSGSubgroups.pack_decode": [],
+        "SCSGSubgroups.decode_class_invariant": [
+          "propext"
+        ],
+        "SCSGSubgroups.decode_refinement": [
+          "propext"
+        ],
+        "SCSGSubgroups.nested_class_invariant": [],
+        "SCSGSubgroups.edit_affected_orbit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SCSGSubgroups.refine_and_edit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SCSGSubgroups.quotient_local": [],
+        "SCSGSubgroups.constant_sum": [
+          "propext"
+        ],
+        "SCSGSubgroups.sum_append_int": [
+          "propext"
+        ],
+        "SCSGSubgroups.partition_sum": [
+          "propext"
+        ],
+        "SCSGSubgroups.gross_ledger": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "path": "research-v2.2-equitable/theory/Equitable.lean",
+      "sha256": "03e5dc468f93a2524e603ef73df195793e0f79c7180d072479ed590cac34c6be",
+      "theorems": 8,
+      "axioms_by_theorem": {
+        "SCSGEquitable.local_exact": [],
+        "SCSGEquitable.next_exact": [
+          "Quot.sound"
+        ],
+        "SCSGEquitable.initial_exact": [
+          "Quot.sound"
+        ],
+        "SCSGEquitable.next_invariant": [],
+        "SCSGEquitable.refinement_no_merge": [],
+        "SCSGEquitable.constant_sum": [
+          "propext"
+        ],
+        "SCSGEquitable.gross_supplied": [
+          "propext"
+        ],
+        "SCSGEquitable.gross_released": [
+          "propext"
+        ]
+      }
+    }
+  ]
+}

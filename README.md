@@ -1,11 +1,5 @@
 # Snow Crystal Sharing Geometry (SCSG)
 
-**Refinement certificate supplement:** [12 Lean theorem declarations: stable and coarsest seed refinement, finite bound](formal/refinement-20270103/README.md).
-
-**v2.2 research supplement (not a runtime replacement):** [Typed equitable refinement, 8 Lean theorem declarations, direct state and gross-flow parity](research-v2.2-equitable/README.md).
-
-**v2.1 research supplement (not a runtime replacement):** [Partial rotational symmetry, exact refinement, Lean 18 theorems and benchmarks](research-v2.1-subgroups/README.md).
-
 **Latest v2.0:** [Godot integration release and startup](research-v2.0/README.md) · [Fixed tag](https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/v2.0). The root code and base specification retain v1.0. Extensions are in separate directories.
 
 
@@ -55,6 +49,16 @@ Each individual image is fitted to the frame; the six-variant gallery uses a com
 [Presentation design reference](docs/PRESENTATION-DESIGN.md)
 
 <!-- /research-presentation-summary -->
+
+## January 3, 2027 formal and finite research supplements
+
+[Reproduce the entire selected Lean proof set, hashes and axiom checks](formal/verification-20270103/README.md).
+
+**Refinement certificate supplement:** [12 Lean theorem declarations: stable and coarsest seed refinement, finite bound](formal/refinement-20270103/README.md).
+
+**v2.2 research supplement (not a runtime replacement):** [Typed equitable refinement, 8 Lean theorem declarations, direct state and gross-flow parity](research-v2.2-equitable/README.md).
+
+**v2.1 research supplement (not a runtime replacement):** [Partial rotational symmetry, exact refinement, Lean 18 theorems and benchmarks](research-v2.1-subgroups/README.md).
 
 ## Visual guide (v1.0–v2.0)
 
