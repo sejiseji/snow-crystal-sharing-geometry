@@ -60,6 +60,12 @@
       "href": "https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/97a55e1306456c095778ffa70d6e26df6d061876/research-v2.1-subgroups",
       "ja": "v2.1 部分回転対称性（2027-01-03）",
       "en": "v2.1 Partial rotational symmetry (2027-01-03)"
+    },
+    {
+      "target": "summary",
+      "href": "https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/7b0699a1dbe8a7e1e1cd34d047c9f2ec91450054/research-v2.2-equitable",
+      "ja": "v2.2 型別等分割",
+      "en": "v2.2 Typed equitable refinement"
     }
   ]
 }
