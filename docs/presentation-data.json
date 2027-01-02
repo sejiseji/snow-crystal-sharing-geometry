@@ -53,5 +53,13 @@
     "fixed_evidence": "https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/907770a4d26bc6f34ea646c6686d2921b443f938/research-v2.0/README.md",
     "visual_source": "https://github.com/sejiseji/snow-crystal-sharing-geometry/blob/907770a4d26bc6f34ea646c6686d2921b443f938/docs/media/watch/README.md",
     "comparison_scope": "Actual Godot rendering, not physical reproduction of natural snow."
-  }
+  },
+  "supplements": [
+    {
+      "target": "summary",
+      "href": "https://github.com/sejiseji/snow-crystal-sharing-geometry/tree/97a55e1306456c095778ffa70d6e26df6d061876/research-v2.1-subgroups",
+      "ja": "v2.1 部分回転対称性（2027-01-03）",
+      "en": "v2.1 Partial rotational symmetry (2027-01-03)"
+    }
+  ]
 }
