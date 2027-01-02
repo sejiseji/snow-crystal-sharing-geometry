@@ -1,0 +1,8 @@
+'SCSGEquitable.local_exact' does not depend on any axioms
+'SCSGEquitable.next_exact' depends on axioms: [Quot.sound]
+'SCSGEquitable.initial_exact' depends on axioms: [Quot.sound]
+'SCSGEquitable.next_invariant' does not depend on any axioms
+'SCSGEquitable.refinement_no_merge' does not depend on any axioms
+'SCSGEquitable.constant_sum' depends on axioms: [propext]
+'SCSGEquitable.gross_supplied' depends on axioms: [propext]
+'SCSGEquitable.gross_released' depends on axioms: [propext]

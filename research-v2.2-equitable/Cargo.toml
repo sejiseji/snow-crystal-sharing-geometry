@@ -1,0 +1,9 @@
+[package]
+name="scsg-equitable"
+version="0.1.0"
+edition="2021"
+[dependencies]
+scsg={path="../research-v2.0"}
+scsg-subgroups={path="../research-v2.1-subgroups"}
+[profile.release]
+lto=true

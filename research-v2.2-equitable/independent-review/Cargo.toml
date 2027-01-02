@@ -1,0 +1,9 @@
+[package]
+name="scsg-equitable-independent-review"
+version="0.1.0"
+edition="2021"
+[dependencies]
+scsg={path="../../research-v2.0"}
+scsg-equitable={path=".."}
+[profile.release]
+lto=true
